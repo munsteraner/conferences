@@ -234,7 +234,40 @@ def self_check(path, prev_count, today):
             errs.append(f"{r['id']}: ended {end} but status {r['status']}")
     if len(rows) < prev_count:
         errs.append(f"row count {len(rows)} < previous {prev_count}")
+    errs += coverage_check(rows, today)
     return rows, errs
+
+
+def coverage_check(rows, today):
+    """Step 7 extras: every series has a future/TBA row; every hub and series
+    appears in this run's search log (if series.tsv/sources.tsv/log exist)."""
+    errs = []
+    byid = {r["id"]: r for r in rows}
+    sp = os.path.join(OUTDIR, "series.tsv")
+    series = load_tsv(sp) if os.path.exists(sp) else []
+    for s in series:
+        nxt = s.get("next_expected", "")
+        r = byid.get(nxt)
+        if r is None:
+            errs.append(f"series {s['series_id']}: next_expected {nxt!r} has no row")
+            continue
+        st = parse_date(r["start_date"])
+        if st is not None and (parse_date(r["end_date"]) or st) < today:
+            errs.append(f"series {s['series_id']}: next_expected {nxt} already passed")
+    lp = os.path.join(OUTDIR, f"search_log_{today.isoformat()}.tsv")
+    if os.path.exists(lp):
+        log = load_tsv(lp)
+        seen = {(l["kind"], l["target"]) for l in log}
+        for s in series:
+            if ("series", s["series_id"]) not in seen:
+                errs.append(f"search log: series {s['series_id']} missing")
+        srcp = os.path.join(OUTDIR, "sources.tsv")
+        for h in (load_tsv(srcp) if os.path.exists(srcp) else []):
+            if ("hub", h["source_id"]) not in seen:
+                errs.append(f"search log: hub {h['source_id']} missing")
+        if not any(l["kind"] == "query" for l in log):
+            errs.append("search log: no queries logged")
+    return errs
 
 
 def main():
