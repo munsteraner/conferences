@@ -247,6 +247,8 @@ def coverage_check(rows, today):
     series = load_tsv(sp) if os.path.exists(sp) else []
     for s in series:
         nxt = s.get("next_expected", "")
+        if s.get("cadence") == "not_tracked":
+            continue  # deliberately untracked (out of scope / one-off)
         r = byid.get(nxt)
         if r is None:
             errs.append(f"series {s['series_id']}: next_expected {nxt!r} has no row")
