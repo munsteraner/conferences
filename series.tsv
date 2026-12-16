@@ -3,7 +3,7 @@ series_id	name	cadence	usual_month	last_edition_id	next_expected	official_url	no
 3dmm2o-conference	Future 3D Additive Manufacturing - The 3DMM2O Conference	annual	Mar	none (first tracked edition upcoming)	3dmm2o-2028	https://3dmm2o.de/?p=1088	Theme rotates; only nano-printing/photonics editions are in scope (2026 theory/design, 2027 chemistry - rejected)
 acp	Asia Communications and Photonics Conference	annual	Nov	acp-2025	acp-2027	https://www.acpconf.com/	
 ampd	19th Annual Meeting Photonic Devices (AMPD	annual	Apr	ampd-2026	ampd-2027	https://www.zib.de/workshop-photonic-devices/	
-anzcop	ANZCOP	annual	Dec	none	anzcop-2026	https://optics.org.au/ANZCOP	
+anzcop	ANZCOP	annual	Dec	anzcop-2026	anzcop-2027	https://optics.org.au/ANZCOP	annual every December (since 2021); 2026 Sydney 6-11 Dec with AIP Congress; 2027 reportedly Perth (quantum.info listing, unconfirmed by ANZOS as of 2026-12-16)
 apc	Optica Advanced Photonics Congress	annual	Jul	apc-2026	apc-2027	https://www.optica.org/events/congress/advanced_photonics_congress/	
 aps-qis	APS Quantum Information Symposium (inaugural)	irregular	Oct	none (first tracked edition upcoming)	aps-qis-2027	https://www.aps.org/about/partner/quantum-information-symposium-2027	cadence heuristic - confirm
 aps-summit	APS Global Physics Summit	annual	Mar	aps-march-2026	aps-summit-2027	https://www.aps.org/events/2027/summit	
@@ -19,12 +19,14 @@ benasque-qnp	Quantum Nanophotonics	biennial	Mar	benasque-qnp-2025	benasque-qnp-2
 benasque-qsi	Benasque Quantum Optics (formerly Quantum Science: Implementations)	biennial	Jun	benasque-qsi-2026	benasque-qo-2028	https://benasque.org/	biennial (2026, 2028); renamed by organisers
 benasque-sqt	Spring School on Superconducting Qubit Technology	biennial	Sep	benasque-sqt-2025	benasque-sqt-2027	https://www.benasque.org/2027sqt/	cadence heuristic - confirm
 bepom	Belgian Photonics Online Meetup (bePOM)	annual	Sep	none (first tracked edition upcoming)	bepom-2027	https://www.bepom.org/	Free hybrid one-day meeting, VUB Brussels
+bicop	British and Irish Conference on Optics and Photonics (BICOP)	annual	Dec	bicop-2026	bicop-2027	https://www.optica.org/events/topical_meetings/optica_british_irish_conf_on_optics_photonics/	[gap] Optica-run 2023-2025; 2026 moved to IEEE UK&I and was cancelled
 bn-workshop	5th Boron Nitride Workshop	biennial	May	none (first tracked edition upcoming)	bn-workshop-2027	https://bnworkshop.org/	cadence heuristic - confirm
 bqit	Bristol Quantum Information Technologies Workshop	annual	Apr	bqit-2026	bqit-2027	https://www.bristol.ac.uk/qet-labs/events/bqit-workshop/	
 cargese-metasurfaces	5th Colloquium on the Physics and Applications of Metasurfaces (Cargèse	biennial	Apr	none (first tracked edition upcoming)	cargese-metasurfaces-2027	https://iesc.universita.corsica/article.php?id_art=2686&id_site=46&lang=en	cadence heuristic - confirm
 cargese-qt	Summer School on Quantum Technologies — next edition	irregular	Jun	cargese-qt-2026	cargese-qt-2027	https://iesc.universita.corsica/	irregular; no edition in IESC 2027 planning (checked 2026-11-25) - next edition 2028 at earliest
 ccw-london	Critical Communications World London	not_tracked	Jun	ccw-london-2026	n/a	https://www.critical-communications-world.com/	out of scope (critical-communications radio trade show)
-cewqo	31st Central European Workshop on Quantum Optics	annual	Jun	cewqo-2026	cewqo-2027	https://www.lightmatter.fau.de/2026/04/cewqo30-the-30th-central-european-workshop-on-quantum-optics-2026/	
+cec-icmc	Cryogenic Engineering Conference / Int. Cryogenic Materials Conference (CEC/ICMC)	biennial	Jun	none (first tracked edition upcoming)	cec-icmc-2027	https://indico.cern.ch/e/cecicmc2027	[gap] US, odd years; ICEC/ICMC runs in even years (ICEC30 Daejeon Jun 2026). Low relevance.
+cewqo	31st Central European Workshop on Quantum Optics	annual	Jun	cewqo-2026	cewqo-2027	https://cewqo31.faj.org.pl/	per-edition sites; CEWQO31 Torun 14-18 Jun 2027 (cewqo31.faj.org.pl)
 cleo	Conference on Lasers and Electro-Optics	annual	May	cleo-2026	cleo-2027	https://cleoconference.org/	
 cleo-europe	CLEO/Europe-EQEC	biennial	Jun	cleo-europe-2025	cleo-europe-2027	https://cleoeurope.org/	cadence heuristic - confirm
 cleo-pr	CLEO/Pacific Rim	biennial	Aug	none (first tracked edition upcoming)	cleo-pr-2028	https://www.cleopacificrim.com/	cadence heuristic - confirm
@@ -34,7 +36,7 @@ damop	58th Annual Meeting of the APS Division of Atomic, Molecular and Optical P
 dgao	128th DGaO Annual Meeting (Jahrestagung)	annual	May	none (first tracked edition upcoming)	dgao-2027	https://dgao.de/jahrestagung/	
 dokdok	DoKDoK Doctoral Conference on Optics	annual	Aug	none	dokdok-2027	https://www.asp.uni-jena.de/dokdok	
 dops-noc	DOPS National Optics Congress	annual	Apr		dops-noc-2027	https://dops.dk/activities/	2026 Aarhus, 2027 Odense
-dpg-samop	DPG Frühjahrstagung SAMOP	annual	Apr	dpg-samop-2026	dpg-samop-2027	https://www.hannover27.dpg-tagungen.de/	
+dpg-samop	DPG Frühjahrstagung SAMOP	annual	Apr	dpg-samop-2026	dpg-samop-2027	https://www.hannover27.dpg-tagungen.de/	DPG Spring Meetings 2029 window 26 Feb-23 Mar 2029 in four weekly slots (venues/sections TBA, per dpg-physik.de 2029 page, seen 2026-12-16); SAMOP 2028 20-24 Mar 2028 venue still tba
 dpg-skm	DPG Frühjahrstagung SKM (90th DPG Jahrestagung)	annual	Mar	dpg-skm-2026	dpg-skm-2027	https://regensburg27.dpg-tagungen.de/	
 dutch-photonics-event	DutchPhotonicsEvent (PhotonicsNL)	annual	Sep		dutch-photonics-event-2027	https://dutchphotonicsevent.nl/	Den Bosch
 ecio	European Conference on Integrated Optics (ECIO27)	annual	May	ecio-2026	ecio-2027	https://ecio-conference.org/	cadence heuristic - confirm
@@ -50,7 +52,7 @@ epic-manufacturing	EPIC Workshop on Efficient Manufacturing — Photonics made i
 epic-quantum	EPIC Technology Meeting on Photonics for Quantum Technologies at Oxford Instruments	irregular	Oct	none (first tracked edition upcoming)	epic-quantum-2027	https://epic-photonics.com/events/epic-technology-meeting-on-photonics-for-quantum-technologies-at-oxford-instruments/	cadence heuristic - confirm
 epixfab-asia-europe	ePIXfab Asia-Europe Silicon Photonics Course and Symposium	annual	Dec	none (first tracked edition upcoming)	epixfab-asia-europe-2026	https://epixfab.eu/en/events/training/asia-europe-silicon-photonics-symposium-2026	
 epixfab-sp-summer-school	ePIXfab Silicon Photonics Summer School (12th edition)	annual	TBA	none (first tracked edition upcoming)	epixfab-sp-summer-school-2027	https://epixfab.eu/en/events	
-eqep	Engineering of Quantum Emitter Properties (EQEP)	annual	Dec	none (first tracked edition upcoming)	eqep-2026	https://sites.google.com/uniroma1.it/eqep/home-page	2024 Innsbruck, 2025 Grenoble (18-19 Dec), 2026 Palaiseau
+eqep	Engineering of Quantum Emitter Properties (EQEP)	annual	Dec	eqep-2026	eqep-2027	https://sites.google.com/uniroma1.it/eqep/home-page	2024 Innsbruck, 2025 Grenoble (18-19 Dec), 2026 Palaiseau
 eqtc	European Quantum Technologies Conference	annual	Nov	eqtc-2026	eqtc-2027	https://www.eqtc2026.eu/	
 erice-quantum-photonics	Quantum Photonics — 103rd Course, International School of Solid-State Physics (Erice)	biennial	Jul	none (first tracked edition upcoming)	erice-quantum-photonics-2028	https://ettoremajoranafoundation.com/en/international-schools/international-school-of-solid-state-physics/	cadence heuristic - confirm
 eslw	European Semiconductor Laser Workshop	annual	Sep	none (first tracked edition upcoming)	eslw-2027	https://www.eslw.eu/	Always directly after ECOC; 2025 DTU, 2026 Madrid 25-26 Sep
@@ -63,7 +65,7 @@ frontiers-lmi	Workshop on the Frontiers in Light-Matter Interaction	irregular	Ju
 gaas-qd-workshop	International GaAs Quantum Dot Workshop	annual	May	gaas-qd-workshop-2026 (Dornbirn, 10-12 Jun 2026; not in tracker)	gaas-qd-workshop-2027	https://gaasqd2026.fhv.at/	Rotating host (Oxford 2023, Traunkirchen 2024, Wroclaw 2025, Dornbirn 2026, Cambridge 2027); each edition gets its own site; Cambridge contact D. Gangloff
 gdr-teq	GDR TeQ colloquium (France)	annual	Nov	none (first tracked edition upcoming)	gdr-teq4-2027	https://gdr-teq.cnrs.fr/en/technologies-quantiques-english	TeQ#4 postponed from Nov 2026 to 27-29 Jan 2027 (ENS Paris-Saclay); TeQ#5 placeholder gdr-teq-2027. Sites gdrteqYYYY.sciencesconf.org
 glasgow-eqt-summer-school	Summer School on Emerging Quantum Technologies (University of Glasgow)	annual	Jun	none (first tracked edition upcoming)	glasgow-eqt-summer-school-2027	https://www.gla.ac.uk/schools/engineering/research/conferences/emerging-quantum-technologies-2026	Editions 2025 and 25-26 Jun 2026; each year gets its own .../emerging-quantum-technologies-YYYY page.
-glasgow-qnw	Glasgow Quantum & Nano Week	irregular	Dec	glasgow-qnw-2026	glasgow-qnw-2027	https://www.gla.ac.uk/events/conferences/sm2q2026/	SM2Q series (2025, 2026 with 1st Glasgow Quantum Summit); cadence heuristic - confirm
+glasgow-qnw	Glasgow Quantum & Nano Week	irregular	Dec	glasgow-qnw-2026	glasgow-qnw-2027	https://www.gla.ac.uk/events/conferences/sm2q2026/	SM2Q series (2025; 2026 2-4 Dec with 1st Glasgow Quantum Summit); 2027 not announced as of 2026-12-16; cadence heuristic - confirm
 graphene-conf	Graphene Conference (Phantoms Foundation)	annual	May	none	graphene-2027	https://www.grapheneconf.com/	17th edition 2027 Seville; distinct from Graphene Week (Graphene Flagship)
 graphene-week	Graphene Week (Graphene Flagship)	annual	Sep	none (2026 Porto 21-25 Sep not tracked)	graphene-week-2027	https://www.graphene-flagship.eu/events-1/graphene-week/	
 grc-computational-optics	Gordon Research Conference — Computational Optics and Intelligent Photonic Devices	biennial	Jul	none (first tracked edition upcoming)	grc-computational-optics-2027	https://www.grc.org/computational-optics-and-intelligent-photonic-devices-conference/	new GRC series, initial year 2027 (24-month cycle); low relevance
@@ -106,15 +108,19 @@ iqn-summer-school	IQN Hub Quantum Networks Summer School (QuNeSS	irregular	Jun	n
 iqt-nordics	IQT Nordics	annual	Jun	iqt-nordics-2026	iqt-nordics-2027	https://iqtevent.com/nordics/	
 isec	20th International Superconductive Electronics Conference	biennial	Oct	none (first tracked edition upcoming)	isec-2027	https://ieeecsc.org/superconductivity-events-calendar	cadence heuristic - confirm
 islc	31st IEEE International Semiconductor Laser Conference	biennial	Jun	islc-2026	islc-2028	https://ieee-islc.org/	cadence heuristic - confirm
+isopc	International School on Physical Computing (Erice)	irregular	Aug	none (2026 2nd workshop not tracked)	isopc-erice-next	https://www.lso.uni-hannover.de/en/isopc	permanent Erice school since 2025 (Calà Lesina/Pernice); workshops 2022, 26-31 Aug 2026; cadence unknown
 iss	International Symposium on Superconductivity	annual	Dec	iss-2026	iss-2027	https://www.iss-board.org/	Japan; low relevance (2)
 issw	International SPAD Sensor Workshop	biennial	Jun	none (ISSW 2026 Seoul 1-4 Jun 2026 not tracked)	issw-2028	https://imagesensors.org/	biennial even years confirmed: 2018 Les Diablerets, 2020 online, 2022 online, 2024 Trento, 2026 Seoul (issw2026.yonsei.ac.kr); announcements appear on imagesensors.org; 2028 host not announced
 it-fab-school	It-fab Hands-on School on Micro and Nanofabrication	annual	Oct	it-fab-school-2026	it-fab-school-2027	https://handsonschool.it-fab.it/	
 itamp-winter-school	ITAMP Winter Graduate School on AMO Science	annual	Jan-Feb		itamp-winter-school-2027	https://lweb.cfa.harvard.edu/itamp-events/winterschool	theme changes yearly; in scope only when theme is quantum optics / light-matter
-itg-photonic-networks	VDE ITG Conference on Photonic Networks	annual	May		itg-pn-2027	https://www.vde.com/pn	2025 Berlin, 2026 Stuttgart
+itg-photonic-networks	VDE ITG Conference on Photonic Networks	annual	May		itg-pn-2027	https://www.vde.com/pn	2025 Berlin, 2026 Stuttgart, 2027 Berlin (Fraunhofer HHI) 11-12 May; submission deadline usually end of January
 iwssd	International Workshop on Superconducting Sensors and Detectors	irregular	Nov	iwssd-2026	iwssd-2027	https://conference-indico.kek.jp/event/385/	revived 2026 (6th, KEK) after 2020 cancellation; pre-2020 roughly biennial
+iztech-quantum-days	IZTECH Quantum Days	annual	Feb	none	iztech-quantum-days-2027	https://iztechquantumdays.iyte.edu.tr/	student-run, Optica-supported; low relevance
+jaszowiec	"International School & Conference on the Physics of Semiconductors ""Jaszowiec"""	annual	Jun	none (first tracked edition upcoming)	jaszowiec-2027	https://jaszowiec.edu.pl/	[gap] Poland, since 1970; 2-day school + conference
+jena-light	Jena LIGHT Conference (Univ. Jena LIGHT profile + Fraunhofer IOF)	annual	Sep-Dec	none	jena-light-2027	https://www.uni-jena.de/en/184635/light-events	[gap] theme rotates (2024 AI, 2025 PICs, 2026 photonics in quantum computing incl. QPIH workshop); include only photonics/quantum themes
 jeppix-pic-training	JePPIX / TU/e PIC expert training	annual	Oct	none	jeppix-pic-training-2027	https://www.jeppix.eu/pic-design-course/	2-week PIC Design Course, annually Oct-Nov in Eindhoven; 2027 edition announced for fall 2027, dates TBA. JePPIX also runs 2-day PIC Concepts Training (22-23 Mar 2027)
 kryo	Kryoelektronische Bauelemente / Cryo-Electronic Devices (KRYO)	annual	Sep	none	kryo-2027	https://www.tu-ilmenau.de/en/university/departments/department-of-electrical-engineering-and-information-technology/profile/institutes-and-groups/advanced-electromagnetics-group/kryo-2026	annual in recent years: 2024 KIT (Bad Herrenalb, 22-24 Sep), 2025 PTB (Erkner, 28-30 Sep; conferences.ptb.de/event/6), 2026 TU Ilmenau (Suhl, 20-22 Sep); rotating German host, late Sep; 2027 host not announced as of 2026-11-25
-lake-como	New Frontiers in Ultrafast Quantum Optics — Lake Como School — next edition	irregular	Jul	lake-como-ufqp-2026	lake-como-uqo-2027	https://ufqp.lakecomoschool.org/	2026 edition 27-31 Jul; not in Lake Como School 2027 calendar -> next edition 2028 at earliest
+lake-como	New Frontiers in Ultrafast Quantum Optics — Lake Como School — next edition	irregular	Jul	lake-como-ufqp-2026	lake-como-uqo-2027	https://ufqp.lakecomoschool.org/	2026 edition 27-31 Jul; not in Lake Como School 2027 calendar (re-checked 2026-12-16) -> next edition 2028 at earliest; placeholder id lake-como-uqo-2027 should become 2028
 laser-wop	Laser World of Photonics (with World of Photonics Congress-06-20..25)	biennial	Jun	none (first tracked edition upcoming)	laser-wop-2027	https://world-of-photonics.com/en/	cadence heuristic - confirm
 les-houches-eqs	Adaptive Measurements and Dissipation Engineering in Quantum Systems — Les Houches Summer	irregular	Aug	none (first tracked edition upcoming)	les-houches-eqs-2027	https://www.houches-school-physics.com/program/program-2027/summer-school-adaptive-measurements-and-dissipation-engineering-in-quantum-systems-1736630.kjsp	cadence heuristic - confirm
 les-houches-ftqc	Fault-Tolerant Quantum Computing — Les Houches workshop	irregular	Apr	none (first tracked edition upcoming)	les-houches-ftqc-2027	https://www.houches-school-physics.com/program/program-2027/	cadence heuristic - confirm
@@ -125,10 +131,11 @@ les-houches-photonics-ai	Photonics & AI — Les Houches Doctoral School	irregula
 les-houches-qnest	Quantum NEST — Quantum Information and Dynamics school, Les Houches	irregular	Jun	none (first tracked edition upcoming)	les-houches-qnest-2027	https://www.houches-school-physics.com/program/program-2027/	cadence heuristic - confirm
 lphys	International Laser Physics Conference (LPHYS)	annual	Jul	none (first tracked edition upcoming)	lphys-2027	https://www.lasphys.com/	2025 Szeged 30 Jun-4 Jul; 2026 Belen (Costa Rica) 6-10 Jul
 lt	International Conference on Low Temperature Physics	triennial	Aug	none	lt31-2028	https://lt30.es/	triennial IUPAP C5; LT31 Pittsburgh Aug 2028 (C5 report Sep 2026; likely 6-12 Aug) - no LT31 website yet
-ltd	International Conference on Low Temperature Detectors	biennial	Jun	none (LTD-21 Santa Fe Jun 2025 not tracked)	ltd-2027	TBA	biennial; LTD-22 2027 proposed in Genoa (INFN Genova) - no official site yet
+ltd	International Conference on Low Temperature Detectors	biennial	Jun	none (LTD-21 Santa Fe Jun 2025 not tracked)	ltd-2027	https://inspirehep.net/conferences/3234302	biennial; LTD-22 27 Jun-2 Jul 2027 Genoa (Magazzini del Cotone, INFN Genova) per INSPIRE record; official site URL not yet identified
 manep-winter-school	MaNEP Winter School (Saas-Fee)	biennial	Jan	none	manep-winter-school-2027	https://manep.ch/	topic changes each edition - check scope; cadence heuristic
 matsus-spring	nanoGe MATSUS Spring Meeting (quantum-emitter symposium)	annual	Mar	none (first tracked edition upcoming)	matsus-spring-2027	https://www.nanoge.org/MATSUSSpring27/home	only the quantum-emitter symposium is relevant; cadence heuristic - confirm
 mauterndorf	24th International Winterschool on New Developments in Solid State Physics (Mauterndorf	biennial	Feb	none (first tracked edition upcoming)	mauterndorf-2027	https://www.jku.at/en/institute-of-semiconductor-and-solid-state-physics/conferences/upcoming-conferences/mauterndorf-winterschool-2027/	cadence heuristic - confirm
+mcqst-conference	Munich Conference on Quantum Science and Technology (MCQST)	irregular (biennial?)	Jun	none (MCQST 2025 Kufstein 3-6 Jun 2025 not tracked)	mcqst-conference-2027	https://www.mcqst.de/	[gap] cadence heuristic - confirm
 meta	17th International Conference on Metamaterials, Photonic Crystals and Plasmonics	annual	Jul	none (first tracked edition upcoming)	meta-2027	https://metaconferences.org/META27/	
 metamaterials-congress	International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)	annual	Sep		metamaterials-2027	https://congress.metamorphose-vi.org/	2026 New York (31 Aug-5 Sep), 2027 Rome
 ml4q-summer-school	ML4Q Summer School	annual	Sep	none (first tracked edition upcoming)	ml4q-summer-school-2027	https://ml4q.de/	Topic rotates; check ml4q.de news from spring
@@ -168,30 +175,32 @@ optica-quantum	Optica Quantum 2.0 Conference and Exhibition	annual	Jun	optica-qu
 optima	Optical Communication, Photonics, Telecommunications, and Intelligent Machine Applications	not_tracked	Dec	optima-2025	n/a	TBA	low relevance / unclear organiser
 owtnm	OWTNM — XXXIII Int. Workshop on Optical Wave & Waveguide Theory and Numerical Modelling	biennial	May	none (first tracked edition upcoming)	owtnm	https://owtnm2027.ufe.cz/en/about/	cadence heuristic - confirm
 paris-saclay-plasmonics-school	International Paris-Saclay Plasmonics School ((PS)2)	biennial	Jul	none (2025 edition 7-11 Jul 2025 not tracked)	paris-saclay-plasmonics-school-2027	https://www.universite-paris-saclay.fr/en/events/thematic-school-international-paris-saclay-plasmonics-school-2025	2027 edition expected by cadence but NOT announced - no row created; recheck
+pd-workshop	International Workshop on New Photon-Detectors (PD)	roughly annual (PD24 Vancouver Nov 2024, PD2025 Bologna Dec 2025, PD2027 China)	varies (Apr-Dec)	none (first tracked edition upcoming)	pd-2027	https://web.infn.it/photondetectors2025/	particle-physics-led photodetector series (SiPM/APD/MCP-PMT/SPAD); IHEP hosts PD2027
 pgc	Photonics Global Conference	not_tracked	Dec	pgc-2025	n/a	TBA	low relevance
 photon-iop	Photon (IOP)	biennial	Sep	none	photon-2028	https://www.photon.org.uk/	even years; Photon 2028 Newcastle 5-8 Sep 2028
 photonica	PHOTONICA Belgrade	biennial	Aug	none	photonica-2027	http://www.photonica.ac.rs/	odd years
 photonics-days	Photonics Days Berlin-Brandenburg	annual	Oct	photonics-days-2026	photonics-days-2027	https://optecbb.de/en/association/photonics-days.html	
-photonics-ireland	Photonics Ireland	biennial	Sep	none	photonics-ireland-2027	https://www.ipic.ie/	odd years
+photonics-ireland	Photonics Ireland	biennial	Sep	none	photonics-ireland-2027	https://www.photonicsireland.ie/	odd years: 2023 Limerick, 2025 Cork (3-5 Sep); 2027 host announced at PI 2025 closing but not online yet
 photonics-north	Photonics North	annual	Jun	photonics-north-2026	photonics-north-2027	https://www.photonicsnorth.com/	
 photonics-switching	Photonics in Switching and Computing	annual	Sep	photonics-switching-2026	psc-2027	http://psc2027.org/	
 photonics-west	SPIE Photonics West	annual	Jan	photonics-west-2026	photonics-west-2027	https://spie.org/conferences-and-exhibitions/photonics-west	
 pic-international	PIC International Conference	annual	Apr	none (first tracked edition upcoming)	pic-international-2027	https://picinternational.net/	
 pic-summit-europe	PIC Summit Europe	annual	Nov	pic-summit-europe-2026	pic-summit-europe-2027	https://www.picsummiteurope.com/	
 piers	49th PhotonIcs & Electromagnetics Research Symposium (PIERS Daejeon)	annual	May	piers-fall-2025	piers-2027	https://daejeon2027.piers.org/	
-plasmonica	Plasmonica Workshop on Plasmonics and Nano-Optics	annual	Jul	none (2026 Pisa 8-10 Jul not tracked)	plasmonica-2027	https://www.plasmonica.it/	annual workshop rotating in Italy; 2026 Pisa, 2027 Rende (CNR NANOTEC & Univ. Calabria); biennial school
+plasmonica	Plasmonica Workshop on Plasmonics and Nano-Optics	annual	Jul	none (2026 Pisa 8-10 Jul not tracked)	plasmonica-2027	https://www.plasmonica.it/	annual workshop rotating in Italy; 2026 Pisa, 2027 Rende (Bv President Hotel; CNR NANOTEC & Univ. Calabria) - dates conflicting (EOS: 7-9 Jul; Plasmonica Bluesky: 8-10 Sep 2027); biennial school
 plmcn	Physics of Light-Matter Coupling in Nanostructures (PLMCN)	annual	Apr	none	plmcn-2027	https://mifp.eu/events	2025 Xiamen, 2026 Yerevan (12-15 Apr)
 pqe	Winter Colloquium on the Physics of Quantum Electronics	annual	Jan	none	pqe-2027	https://www.pqeconference.com/	poster deadline 1 Nov
 q-expo	Q-Expo (European Quantum Industry Consortium)	annual	TBA	none (first tracked edition upcoming)	q-expo-2027	https://qexpo.org/	
-q2b-chicago	Q2B Chicago	annual	Dec	none (first tracked edition upcoming)	q2b-chicago-2026	https://q2b.qcware.com/conference/2026-chicago	
+q2b-chicago	Q2B Chicago	annual	Dec	q2b-chicago-2026	q2b-chicago-2027	https://q2b.qcware.com/conference/2026-chicago	
 q2b-copenhagen	Q2B Copenhagen	annual	Sep-Oct		q2b-copenhagen-2027	https://q2b.qcware.com/	replaced Q2B Paris from 2026
 qcmc	17th International Conference on Quantum Communication, Measurement and Computing	biennial	Aug	none (first tracked edition upcoming)	qcmc-2027	https://www.qcmc2027.com/	cadence heuristic - confirm
 qcrypt	QCrypt	annual	Aug	qcrypt-2026	qcrypt-2027	https://qcrypt.net/2026/2027/	
 qd	International Conference on Quantum Dots (QD)	biennial (even years)	May-Jul	qd-2026	qd-2028	https://qd2026.org/	13th edition Busan 17-22 May 2026; host rotates; edition sites named qdYYYY.org
 qip	30th Quantum Information Processing Conference	annual	Feb	qip-2026	qip-2027	https://qipconference.org/2027/	
 qkd-summer-school	Quantum Key Distribution Summer School (IQC Waterloo / ETH)	annual	Aug	none (first tracked edition upcoming)	qkd-summer-school-2027	https://uwaterloo.ca/institute-for-quantum-computing/events/workshops/quantum-key-distribution-summer-school	Odd years Waterloo, even years Les Diablerets (indico.global)
-qno	International Conference on Quantum & Nonlinear Optics (QNO)	irregular	Dec	none (2019 edition not tracked)	qno-2026	https://sites.google.com/view/qno2026	Universiti Malaya; editions 2018, 2019, 2026
+qno	International Conference on Quantum & Nonlinear Optics (QNO)	irregular	Dec	qno-2026	qno-next	https://sites.google.com/view/qno2026	Universiti Malaya; editions 2018, 2019, 2026
 qon	Quantum Optics and Nanocrystals (DIPC)	irregular	May	none (first tracked edition upcoming)	qon-2027	https://qon2027.dipc.org/	cadence unknown
+qphoton-networking	CZS Center QPhoton Networking Conference	annual	Jul-Sep	none (2025 Jena not tracked)	qphoton-networking-next	https://qphoton.de/	[gap] rotates Jena/Ulm/Stuttgart; 2026 edition not found
 qpih-workshop	Quantum Photonics Innovation Hub (QPIH) Workshop Series, Fraunhofer IOF Jena	irregular	Mar	qpih 2026-09 Photonics in Quantum Computing (16-17 Sep 2026; not in tracker)	qpih-workshop-2027-spring	https://www.iof.fraunhofer.de/en/events/training-and-courses/quantum-hub.html	Twice a year (March and September), topic changes each time, free of charge; check https://www.iof.fraunhofer.de/en/events.html for the 2027 list
 qps	Quantum Photonics Spotlight	biennial	Sep	qps-2026	qps-2028	https://phoqs.uni-paderborn.de/en/veranstaltungen/quantum-photonics-spotlight-2028	cadence heuristic - confirm
 qschool-single-photonics	<Q|School Single Photonics Short Course (CU Boulder / NIST)	annual	August	qschool-single-photonics-2026 (not in TSV)	qschool-single-photonics-2027	https://www.colorado.edu/initiative/cubit/q-school	Short course with labs on single-photon sources/detectors/metrology
@@ -201,11 +210,11 @@ quantum-days	Quantum Days (Canada)	annual	Feb	quantum-days-2027	quantum-days-202
 quantum-dot-day	UK Quantum Dot Day	annual	Nov	quantum-dot-day-2026	quantum-dot-day-2027	https://iop.eventsair.com/qdd2025/	rotating UK host (Bristol, Lancaster, Sheffield, Edinburgh, Cambridge, Imperial, Nottingham, Manchester, UCL); 2025 via IOP, 2026 Sheffield Town Hall 26 Nov; 2027 host not yet announced
 quantum-effects	Quantum Effects	biennial	Oct	quantum-effects-2026	quantum-effects-2028	https://www.messe-stuttgart.de/quantum-effects/en/	no 2027 edition; official site: next 24-25 Oct 2028
 quantum-ideas-factory	Quantum Ideas Factory (ACP Jena)	annual	Mar	none	quantum-ideas-factory-2027	https://www.asp.uni-jena.de/	3rd edition in 2027
-quantum-innovation	Quantum Innovation (Japan international symposium)	annual	Dec	none (first tracked edition upcoming)	quantum-innovation-2026	https://quantum-innovation.riken.jp/	Tokyo 2021-24, Osaka 2025, Nagoya 2026
+quantum-innovation	Quantum Innovation (Japan international symposium)	annual	Dec	quantum-innovation-2026	quantum-innovation-2027	https://quantum-innovation.riken.jp/	Tokyo 2021-24, Osaka 2025, Nagoya 8-11 Dec 2026; month varies (Jul 2025, Oct 2024, Nov 2023, Dec 2026); 2027 not yet announced
 quantum-korea	Quantum Korea	annual	Jul	quantum-korea-2026	quantum-korea-2027	https://quantum-korea.kr/en/main	
 quantum-meets	Quantum Meets	annual	May	none (first tracked edition upcoming)	quantum-meets-2027	https://qdnl.nl/events/quantum-meets-2027	
 quantum-networks-summit	Quantum Networks Summit	irregular	Apr	none (first tracked edition upcoming)	quantum-networks-summit-2027	https://www.uppersideconferences.com/quantum-networks/2027/	cadence heuristic - confirm
-quantum-optics-latam	Quantum Optics (Latin American conference series)	biennial	Dec	none (first tracked edition upcoming)	quantum-optics-latam-2026	https://quantumoptics.lat/	since 2000, rotates through Latin America; XI edition Merida Dec 2026; next expected 2028
+quantum-optics-latam	Quantum Optics (Latin American conference series)	biennial	Dec	quantum-optics-latam-2026	quantum-optics-latam-2028	https://quantumoptics.lat/	since 2000, rotates through Latin America; XI edition Merida Dec 2026; next expected 2028
 quantum-photonics-erfurt	Quantum Photonics Erfurt	irregular	Apr	none (first tracked edition upcoming)	quantum-photonics-erfurt-2027	https://www.quantum-photonics.de/en	cadence heuristic - confirm
 quantum-tech-world	Quantum.Tech World	annual	May	quantum-tech-world-2026	quantum-tech-world-2027	https://www.quantumtechexpo.com/	
 quantumatter	QUANTUMatter (within QuAI Summit + Expo)	annual	Oct	quantumatter-2026	quantumatter-2027	https://www.quantumconf.eu/2027/	
@@ -214,12 +223,14 @@ quest-is	QUEST-IS - Quantum Engineering Sciences & Technologies for Industry & S
 qunew	Quantum Networks Workshop (QuNeW)	annual	May	none (first tracked edition upcoming)	qunew-2027	https://www.oist.jp/conference/qunew-2027	
 qvls-winter-school	QVLS Winter School	annual	Feb	none	qvls-winter-school-2027	https://www.qvls.de/events	topic changes yearly
 reiqi	Rare Earth Ions for Quantum Information workshop (REIQI)	annual	Sep	none (first tracked edition upcoming)	reiqi-2027	https://reiqi.sciencesconf.org	2024 Munich 18-20 Sep; 2025 Nice 16-17 Sep; 2026 Delft 15-17 Sep
+riao-rno	Reunión Nacional de Óptica (SEDOPTICA) / RIAO	irregular	Jun-Jul	none (2024 RNO not tracked)	riao-rno-2027	https://riaof.org/riao-rno-2027/	RNO every 2-3 years since 1988; 2027 joint with RIAO in Tarragona
 rptu-cavity-week	Intensive Week on Cavity Physics: Cavity Control of Quantum Materials	irregular	Feb	none (first tracked edition upcoming)	rptu-cavity-week-2027	https://apelster.physik.rptu.de/Conferences/Cavity/index.html	cadence heuristic - confirm
 sbdd	Hasselt Diamond Workshop (SBDD)	annual	Mar	none	sbdd-xxxi-2027	https://sbdd-hasselt.org	
 scom	Strong Coupling with Optical Materials (SCOM)	irregular	Jul	none (first tracked edition upcoming)	scom-2027	https://www.sydney.edu.au/science/schools/school-of-chemistry/research/scom6.html	6th edition; earlier editions NL, ES, SE, US, DK - European editions likely to return
 sfqo	International Workshop on Strong-field Quantum Optics	annual	Sep	none (first tracked edition upcoming)	sfqo-2027	https://sfqo.org/	1st edition 2026, 2nd 13-17 Sep 2027 Porquerolles; cadence inferred from two consecutive years; month of 2026 edition not checked
 sheffield-qon-winter-school	5th Quantum Optics and Nanophotonics Winter School	annual	Jan	none (first tracked edition upcoming)	sheffield-qon-winter-school-2027	https://quantumschool.sheffield.ac.uk/	
 siegman-school	Siegman International School on Lasers	annual	Aug	none	siegman-school-2027	https://www.optica.org/siegmanschool	
+sigcomm-qunet	ACM SIGCOMM Workshop on Quantum Networks and Distributed Quantum Computing (QuNet)	annual	Aug	none (2026 3rd edition not tracked)	sigcomm-qunet-2027	https://conferences.sigcomm.org/	[gap] at ACM SIGCOMM; not to be confused with German QuNET initiative or OIST QuNeW
 sioe	Semiconductor and Integrated OptoElectronics Conference	annual	Mar	none (first tracked edition upcoming)	sioe-2027	https://compoundsemiconductorhub.org/sioe-conference/	cadence heuristic - confirm ; organiser page calls it annual (2025, 2026 held)
 siqew	Silicon Quantum Electronics Workshop	annual	Sep/Oct	none (first tracked edition upcoming)	siqew-2027	https://siqew2027.com/	No permanent site; 2024 Davos, 2025 California, 2026 Incheon
 sm2q	Int. Conf. on Superconductor Materials and Metamaterials for Quantum Hardware (SM2Q) / Glasgow Quantum & Nano Week	annual	Dec	glasgow-qnw-2026	glasgow-qnw-2027	https://www.gla.ac.uk/events/conferences/sm2q2026/	1st edition 18-19 Nov 2025, 2nd 2-4 Dec 2026; cadence inferred from two editions - confirm
@@ -234,7 +245,7 @@ spw	13th Single Photon Workshop (SPW	biennial	Nov	spw-2026	spw-2027	https://spw2
 sqa	Superconducting Qubits and Algorithms (SQA)	annual	Aug	none	sqa-2027	https://www.sqa-conference.org/	2025 Delft, 2026 Gothenburg (25-28 Aug), 2027 Italy 7-10 Sep
 swiss-quantum-days	Swiss Quantum Days (+ Swiss Quantum Winter School)	annual	Feb		swiss-quantum-days-2027	https://swissquantumdays.ch/	winter school row swiss-quantum-winter-school-2027
 tfln	International Conference on Thin Film Lithium Niobate Integrated Photonics	biennial	Sep	none (first tracked edition upcoming)	tfln-2027	https://tfln.ethz.ch/	cadence heuristic - confirm
-tqc	Theory of Quantum Computation, Communication and Cryptography	annual	Aug	tqc-2026	tqc-2027	https://tqc-conference.org/	2027 Grenoble (30 Aug-3 Sep per tqc.iaqi.org archive); 2028 Sydney announced (row tqc-2028); after 2027 edition set next_expected to tqc-2028
+tqc	Theory of Quantum Computation, Communication and Cryptography	annual	Aug	tqc-2026	tqc-2027	https://tqc-conference.org/	2027 Grenoble (28 Aug-3 Sep, Maison MINATEC, per tqc-conference.org); 2028 Sydney announced (row tqc-2028); after 2027 edition set next_expected to tqc-2028
 uk-nqt-showcase	UK National Quantum Technologies Showcase	annual	Nov		uk-nqt-showcase-2027	https://www.nqcc.ac.uk/events/	London, one day
 uk-semiconductors	UK Semiconductors	annual	Jul	none (first tracked edition upcoming)	uk-semiconductors-2027	https://uksemiconductors.com/	Sheffield; 2026: 1-2 Jul
 us-sce-workshop	Biennial U.S. Workshop on Superconductor Electronics, Devices, Circuits, and Systems	biennial	Jun	none (first tracked edition upcoming)	us-sce-workshop-2027	https://usc4sce.org/	Invitation only; 22nd edition Santa Fe 6-10 Apr 2025; month varies (Apr-Nov).

@@ -1,0 +1,604 @@
+kind	target	status	hits_in_scope	new_rows_added	note
+gap	T1 x Winter School x Germany	ok	0	0	[gap] 0 upcoming rows; search found only MPSP (internal), SAOT Winter Academy (internal grad school -> candidates), Fraunhofer Photonica (students, paused 2026). No public 2027 DE winter school.
+gap	T2 x Winter School x Germany	ok	0	0	[gap] 1 row; search surfaced Mauterndorf 2027 (AT, already mauterndorf-2027), Sheffield QON WS 2027 (already), QVLS WS (already, ions). Nothing new in DE.
+gap	T4 x Summer School x Germany	ok	0	0	[gap] 0 rows; only Saarland QIT summer school 8-12 Mar 2027 (bachelor-level theory -> candidates); MCQST summer school 2026 past.
+gap	T4 x Winter School x Germany/Europe	ok	0	0	[gap] QKD winter schools: HellasQCI WS (Nov 2025 one-off so far -> candidates); European QKD summer school already tracked (qkd-summer-school). Nothing new.
+gap	T5 x Workshop x Germany	ok	0	0	[gap] 2 rows; searched TFLN/LN workshops (Bochum PULS LN25 was invitation-only THz roadmap, no 2026/27 edition) and IHP/Fraunhofer Si-photonics workshops (EFDS 2026 past). Found Jena LIGHT (PIC 2025 / QC 2026 themes) -> new candidate row.
+gap	T5 x Summer School x Europe	ok	0	0	[gap] 1 row; ePIXfab summer school already tracked; ChipLight Riga/Bergamo 2026 and INPHOMIR 2026 past with no 2027 edition announced.
+gap	T5 x Winter School x Europe	ok	0	0	[gap] 0 rows; no PIC/Si-photonics winter school 2027 found (Tampere NL photonics WS, ICTP Winter College, Sheffield already tracked).
+gap	T7 x Summer School x Germany	ok	0	0	[gap] 2 rows; no superconducting-qubit/cryo summer school in DE announced for 2027 (WMI/Juelich/KIT). Benasque SQT already tracked.
+gap	T7 x Conference x rest of world (cryo engineering)	ok	1	1	[gap] Added CEC/ICMC 2027 (Knoxville, 13-17 Jun 2027) as low-relevance cryo-engineering flagship.
+gap	T1 x Summer School x Germany/Europe	ok	0	0	[gap] ISS:IQP Bristol (one-off, already rejected), AQUARiQ/Aurora (tracked), NBQSS 2027 (tracked). No new IQP summer school.
+gap	T6 x Summer School x Europe	ok	0	0	[gap] SPP12 school (part of spp12-2027), Paris-Saclay plasmonics school (tracked), Plasmonica (tracked), POLIMA (rejected). Nothing new.
+gap	T2 x School x any (SNSPD/detector school)	ok	0	0	[gap] No SNSPD school in 2027; WE-Heraeus SNSPD seminar already tracked (weh-snspd-2027); EPFL MICRO-635 is a course (rejected before).
+gap	T6/T3 x Seminar x Germany (WE-Heraeus)	ok	1	0	[gap] Checked WEH 2027 listing: photonic QI (Japanese-German), SNSPD, molecules, Schroedinger cats, neutral atoms all tracked. Brazilian-German WEH 'New Probes for Correlations' (Natal) -> candidates (mostly cold-atom/CM).
+gap	Symposium x Europe (all topics 0)	ok	2	2	[gap] Type label rarely used in EU; search found OPAL 2027 (IFSA, co-located with tracked aqti-2027) -> new candidate row; Baltic quantum photonics conference (Riga, Feb 2026) -> archived row.
+gap	T3 x Symposium x Germany	ok	0	0	[gap] MPL symposia 2026 (Leuchs symposium) past; MCQST conference (biennial, 2025 Kufstein) -> new candidate placeholder 2027.
+gap	DPG Spring Meeting SAMOP/SKM	ok	0	0	[gap] present (dpg-samop-2027, dpg-skm-2027, 2028 rows).
+gap	WE-Heraeus seminars on quantum photonics	ok	0	0	[gap] present (17 weh-* rows incl. weh-photonic-qi-2027, weh-snspd-2027).
+gap	PIERS	ok	0	0	[gap] present (piers-2027).
+gap	Photonics Days Berlin-Brandenburg	ok	0	0	[gap] present (photonics-days-2027).
+gap	Photonics Days Jena / Photonics Day Jena	ok	0	0	[gap] career/networking day (Fraunhofer IOF, 15 Sep 2026) -> candidates.
+gap	Jena LIGHT Conference	ok	1	1	[gap] missing; annual Uni Jena LIGHT-profile conference, themes 2024 AI, 2025 PICs (1-3 Dec), 2026 Photonics in Quantum Computing (Sep). Added jena-light-2027 candidate + new series.
+gap	QPhoton Networking Conference (CZS Center Jena/Stuttgart/Ulm)	ok	1	1	[gap] missing; 4th edition Jena 29-30 Sep 2025 (prior 2022-2024). 2026 edition not found; added qphoton-networking-next candidate + series.
+gap	SFB/TRR summer schools (TRR 142, SFB 1143, SFB 1227)	ok	0	0	[gap] TRR 142 ended Dec 2025; SFB 1143 school May 2026 (not photonics); no 2027 school found.
+gap	Quantum Effects Stuttgart	ok	0	0	[gap] present (quantum-effects-2028; 2027 cancelled row).
+gap	QuantumBW / IQST events	ok	0	0	[gap] no public 2027 conference; IQST graduate-school events internal; QuantumBW exhibits at Quantum Effects.
+gap	QuNET initiative	ok	0	0	[gap] BMFTR programme, only industry workshops (2025); no 2027 event. Name clash: ACM SIGCOMM QuNet workshop -> added placeholder.
+gap	ACM SIGCOMM QuNet workshop	ok	1	1	[gap] 3rd edition 17 Aug 2026 at SIGCOMM; added sigcomm-qunet-2027 candidate placeholder (rel 2) + series.
+gap	QSolid	ok	0	0	[gap] project ended Dec 2026 (closing event Oct 2026 Juelich); no public conference.
+gap	Munich Quantum Valley events	ok	0	0	[gap] MQV events page lists only outreach + DPG/World of Quantum (all tracked).
+gap	MCQST Conference (Munich Conference on Quantum Science and Technology)	ok	1	1	[gap] missing; MCQST 2025 Kufstein 3-6 Jun 2025 (open to all). Added mcqst-conference-2027 candidate placeholder.
+gap	Optica Advanced Photonics Congress / IPR	ok	0	0	[gap] present (apc-2027, ipr-2027).
+gap	CLEO Pacific Rim	ok	0	0	[gap] present (cleo-pr-2028).
+gap	ICQOQI	ok	0	0	[gap] no 2027 edition found; ICQIO 2027 Seoul is WASET -> candidates.
+gap	NOEKS	ok	0	0	[gap] present (noeks-18-2027).
+gap	Int. Conf. Nanophotonics and Micro/Nano Optics	ok	0	0	[gap] present (nanop-2027).
+gap	MPL Erlangen schools/symposia	ok	0	0	[gap] no 2027 event listed; CEWQO 2027 tracked.
+gap	SAOT Winter Academy Erlangen	ok	0	0	[gap] internal graduate-school academy -> candidates.
+gap	ETH/EPFL quantum (photonics) summer schools	ok	0	0	[gap] EPFL-ETH 2027 schools still at proposal call; QKD summer school & Swiss Quantum Days/Winter School tracked.
+gap	Oxford/Quantum.Tech	ok	0	0	[gap] present (quantum-tech-world-2027 etc.).
+gap	Photonics Ireland	ok	0	0	[gap] present as candidate (photonics-ireland-2027); biennial, 2027 dates not yet published.
+gap	BICOP (British and Irish Conf. on Optics and Photonics)	ok	1	1	[gap] missing; 2026 edition (IEEE, 15-17 Dec 2026 London) CANCELED per IEEE Photonics Society; added bicop-2026 cancelled row + bicop-2027 candidate + series.
+gap	QCrypt / TQC	ok	0	0	[gap] present.
+gap	Quantum Matter / QUANTUMatter	ok	0	0	[gap] present.
+gap	EPS QEOD (Europhoton, CLEO/Europe)	ok	0	0	[gap] present.
+gap	FEMTO (Femtochemistry conference)	ok	0	0	[gap] femtochemistry series (FEMTO16 Trieste 2025) - out of scope -> candidates.
+gap	Varenna Enrico Fermi school	ok	0	0	[gap] no 2027 quantum-optics course announced.
+gap	Jaszowiec semiconductor school & conference	ok	1	1	[gap] missing; 55th edition 12-18 Jun 2027, Poland (light-matter, QDs). Added jaszowiec-2027.
+gap	CEC/ICMC / ICEC cryogenic engineering	ok	1	1	[gap] missing; CEC/ICMC 2027 Knoxville 13-17 Jun 2027 added (rel 1).
+gap	KSOP summer school (KIT)	ok	0	0	[gap] biennial, 2026 edition; next 2028 -> candidates.
+gap	Hannover PhoenixD / QuantumFrontiers	ok	0	0	[gap] no 2027 conference; DPG SAMOP 2027 Hannover tracked.
+gap	Group IV Photonics / IEEE SiPhotonics	ok	0	0	[gap] present (ieee-siphotonics-2027).
+gap	VDE ITG Photonic Networks	ok	1	0	[gap] row itg-pn-2027 existed as TBA candidate; now dated 11-12 May 2027 Berlin, deadline 31 Jan 2027 -> update.
+gap	Optica QIM (Quantum Information and Measurement)	ok	0	0	[gap] folded into Optica Quantum 2.0 (optica-quantum-2027 tracked).
+gap	EOS Optical Microsystems (Capri)	ok	0	0	[gap] now a topical meeting inside EOSAM (EOSAM 2027 Wroclaw tracked via eosam rows).
+gap	Quantum Internet Alliance schools	ok	0	0	[gap] no QIA school 2027 found.
+gap	EIN Quantum NRW	ok	0	0	[gap] network only; no public 2027 event found.
+gap	Baltic Quantum Photonics conference (Riga)	ok	1	1	[gap] missing; 11-13 Feb 2026 Riga (ToEQPL project) - added archived row so a next edition is spotted.
+gap	OPAL 2027 (IFSA)	ok	1	1	[gap] co-located with tracked aqti-2027; added as low-relevance candidate.
+hub	optica-events-calendar	ok	14	1	[hubsA] optica.org/events via Exa (WebFetch DNS-blocked); 2027 calendar PDF + global_calendar event pages via Exa search. All Optica congresses/OFC/CLEO/FiO match list. New: 4th IZTECH Quantum Days (Izmir, 27-28 Feb 2027). DesignFab deadline 15 Dec passed -> cfp_closed; Sheffield QON school (Optica-listed) deadline 15 Dec passed -> cfp_closed.
+hub	spie-events	ok	8	0	[hubsA] Exa web_fetch now returns full SPIE calendar (WebFetch still DNS-blocked). Dates match for PW27, O+O Prague, D+S, O+P, SPIE-CLP APC, Sensors+Imaging, Photonics Europe 2028. O+O post-deadline window closed 9 Dec -> cfp_closed. Photonics for Quantum 2027 not yet announced (page still shows 2026).
+hub	ieee-photonics-society-conferences	ok	8	0	[hubsA] Upcoming-events table via Exa: QPAIN, SiPhotonics, OMN, OECC, SUM, RAPID, IPC 2027 all match. ONDM/SBFoton IOPC/SPC/Photonics AI 2028/ETOP -> candidates (out of scope).
+hub	ieee-quantum-week	ok	1	0	[hubsA] QCE27 10-15 Oct 2027 Raleigh confirmed; no new info.
+hub	dpg	ok	4	0	[hubsA] Hannover27 deadlines unchanged; 2028 page unchanged (SAMOP venue still tba 20-24 Mar 2028). New: 2029 Spring Meetings window 26 Feb-23 Mar 2029 (four weekly slots, venues TBA).
+hub	wilhelm-and-else-heraeus-foundation	ok	16	1	[hubsA] Read seite-1..8: pagination gap now fixed on seite-2 (Mar 16-May 27 visible). All tracked WEH rows re-verified. New: Brazilian-German WEH 'New Probes for Correlations in Quantum Systems: From Photons...' (Natal, Nov 2027; listing 8-12 Nov vs detail page 1-5 Nov). 879 Entanglement deadline 9 Dec passed -> cfp_closed.
+hub	european-optical-society-eps-qeod	ok	4	1	[hubsA] events.html shows only 5 near-term items; sub-lists /events/eos/, /events/eos-co-sponsored/, /events/other-events/, /events/schools-courses/ found via Exa search. Plasmonica 2027 dates 7-9 Jul (Rende) from EOS co-sponsored page -> plasmonica-2027 updated. New: RIAO-RNO 2027 Tarragona. EOSAM 2027 unchanged. Europhoton site still shows 2026.
+hub	cleo-europe-eqec	ok	1	0	[hubsA] Deadlines page unchanged (paper deadline 25 Jan 2027; conf 21-25 Jun 2027).
+hub	gordon-research-conferences	ok	8	0	[hubsA] Exa fetch of find-a-conference is alphabetical/paginated; checked 2027 pages for QCLM, Quantum Sensing, PPP, Comp Optics, Metamaterials via search - all match. Series pages for Mech Quant, Quantum Science, Plasmonics&Nano show no 2028 dates yet. Atomic Physics GRC now 'Inactive' (no 2027). Quantum Biology GRC 2027 -> candidate.
+hub	les-houches-school-of-physics	ok	8	0	[hubsA] program-2027 read in full; all in-scope items already tracked (Photonics&AI, NIQO, FTQC, QNEST, low-dim fluids, EQS/adaptive measurements, ONNA27, trapped charged particles). program-2028 still CRAWL_NOT_FOUND.
+hub	erice-ettore-majorana-foundation	ok	2	1	[hubsA] ISSSP page: QP 103rd course 2-8 Jul 2028 unchanged. Found International School on Physical Computing (ISOPC; Calà Lesina/Pernice; 2nd workshop Aug 2026) -> TBA placeholder for next workshop. Attosecond School 2027 -> candidate. No 2027 summary PDF yet.
+hub	carg-se-iesc	ok	2	0	[hubsA] 2027 planning unchanged: Metasurfaces colloquium 5-9 Apr, MesoSchool 5-15 Oct; still no QT4CC in 2027.
+hub	centro-de-ciencias-de-benasque	ok	5	0	[hubsA] 2027 list: QNP, CEN, QI, SQT, BLINH(untitled) match. 2028 list: Benasque Quantum Optics 18 Jun-1 Jul matches; no Nanolight 2028 yet; Atomtronics 2028 -> candidate.
+hub	ictp-trieste	ok	1	0	[hubsA] Indico category lists through Dec 2027; only Winter College on Optics in scope (tracked). Quantum-complexity/many-body items -> candidates.
+hub	varenna-enrico-fermi-school-sif	ok	0	0	[hubsA] Fermi school main page reachable via Exa; 2027 course page (sif.it/corsi/scuola_fermi/2027) still CRAWL_NOT_FOUND - 2027 courses not yet published.
+hub	quantum-flagship-qt-eu-events-eqtc	ok	2	0	[hubsA] qt.eu/events: LIFT, QCTiP, AFQC, World of Quantum, AIDAQ. EQTC 2027 Athens 8-11 Nov confirmed via EuroQuIC event page. AFQC/AIDAQ -> candidates.
+hub	epixfab	ok	1	0	[hubsA] Only Asia-Europe SiPh course/symposium 16-18 Dec 2026 (now ongoing). Summer school 2027 not yet listed.
+hub	photonhub-europe	ok	0	0	[hubsA] Only European Photonics Venture Forum 2027 (Valencia, 24-25 Feb) - business event, not tracked.
+hub	epic-epic-photonics-com	ok	4	1	[hubsA] List read to Jun 2028 (EPIC Summit). imec/Oxford Instruments/DELO meetings unchanged. New: Online Technology Meeting on Photonics for Quantum and Satellite Communication (24 May 2027).
+hub	ecio	ok	1	0	[hubsA] ECIO27 24-27 May 2027 DTU Lyngby; paper deadline 19 Mar 2027 unchanged.
+hub	ecoc-2027	ok	1	0	[hubsA] ECOC 2027 10-14 Oct Milano unchanged.
+hub	mcqst	ok	0	0	[hubsA] Only internal/EDI events and SimQuDyn (already rejected); nothing in scope.
+hub	ml4q	ok	0	0	[hubsA] Only news/outreach posts; nothing upcoming in scope.
+hub	quantumfrontiers	ok	0	0	[hubsA] Colloquia/workshops only.
+hub	qutech	ok	0	0	[hubsA] No upcoming events listed.
+hub	phoqs-paderborn	ok	0	0	[hubsA] Event formats page unchanged (QPS series, NOEKS18, TheoQS); no new upcoming events.
+hub	asc-applied-superconductivity-conference	ok	1	0	[hubsA] Future ASCs table: ASC 2028 still TBD.
+hub	eucas-esas	ok	2	0	[hubsA] EUCAS 2027 Heidelberg 5-10 Sep and EUCAS 2029 Liverpool unchanged; other items (IREF, CEC/ICMC, PASREG, MT30) out of scope.
+hub	ieee-csc-calendar-wolte-isec	ok	2	0	[hubsA] ISEC 2027 San Diego 24-28 Oct unchanged; no WOLTE 2028 entry yet.
+hub	qcmc	ok	1	0	[hubsA] QCMC 2027 Ottawa 9-13 Aug confirmed (qcmc2027.com launched; deadlines TBA).
+hub	qip-iaqi	ok	1	0	[hubsA] QIP 2027 Singapore; QIP 2028 host still not announced.
+hub	single-photon-workshop	ok	1	0	[hubsB] spw2027.org: 15-19 Nov 2027 Singapore; abstract submission opening TBA, deadline 1 Jul 2027, early reg 15 Sep 2027 - matches spw-2027
+hub	nanometa-eps	ok	0	0	[hubsB] nanometa.org still shows 2026 edition only; EPS highlight page says 11th edition Jan 2028 Seefeld (nanometa-2028 TBA placeholder unchanged)
+hub	meta-conferences	ok	1	0	[hubsB] META 2027 Niagara Falls 13-16 Jul 2027, submission deadline 12 Feb 2027, early reg 23 Apr - matches meta-2027
+hub	piers	ok	1	0	[hubsB] recent-piers: only Daejeon 9-13 May 2027 for 2027; extended abstract deadline 20 Dec 2026 unchanged; no PIERS 2027 autumn edition announced yet
+hub	icton	ok	1	0	[hubsB] Instytut Lacznosci page lists ICTON 2027 (Ischia 4-8 Jul 2027, QPhot + QC workshops); no change; no ICTON 2028 yet
+hub	wilhelm-und-else-heraeus-stiftung-semina	ok	13	0	[hubsB] Exa fetch of category pages seite-1..4 (now through Mar 2028): all in-scope seminars already tracked; new out-of-scope listings (SPM quantum world Dec 2027, non-Markovian, 2028 seminars) -> candidates; Indico 879 still says application open despite 9 Dec deadline
+hub	quantum-info-conference-list-a-white	ok	3	1	[hubsB] list grew 89->103 meetings; only new in-scope find: Quantum 2027 (Matera 16-22 May, INRiM/UniTo foundations+QI with photons) added as candidate; rest industry/theory -> candidates. WebFetch/curl blocked (host not allowed), Exa works
+hub	optica-annual-events-calendar-pdf	ok	7	0	[hubsB] PDF unchanged: Design&Fab 11-15 Apr (deadline passed -> cfp_closed), Quantum 2.0 07-10 Jun, ImageSense 12-16 Jul (rejected earlier), APC 18-22 Jul, Laser Congress, FiO, OFC, CLEO all match
+hub	eps-quantum-electronics-optics-division	ok	1	0	[hubsB] QEOD page has board/prizes only, no events list; EPS events calendar eps.org/events/list shows CLEO/Europe-EQEC 2027 (21-25 Jun) + nuclear meetings; no new QEOD topical meetings announced (Europhoton 2028 not yet)
+hub	we-heraeus-binational-seminars-category	ok	3	1	[hubsB] 10 binational seminars 2027; new: Brazilian-German 'New Probes for Correlations... From Photons to Ultracold Gases to Solids' (Natal, Nov 2027) added low relevance; others out of scope
+hub	andrew-white-quantum-conference-list	ok	4	0	[hubsB] quantum.technology mirror identical to quantum.info (103 meetings 2027); /conf/2028.html lists 4 meetings (APS GPS 2028, CLEO-PR 2028, QPS 2028, TQC 2028) all tracked
+hub	eth-zurich-tfln-conference	ok	1	0	[hubsB] tfln.ethz.ch homepage renders empty and WebFetch DNS-blocked; Exa search surfaced /call-for-abstracts.html (deadline 31.01.2027) and /registration-accommodation.html (reg opens Mar 2027) - tfln-2027 confirmed
+hub	epixfab-events-training	ok	2	0	[hubsB] Asia-Europe SiPh course 16-17 Dec + symposium 18 Dec 2026 now running -> epixfab-asia-europe-2026 status ongoing; no 2027 summer school dates yet
+hub	benasque-yearly-conference-list	ok	5	0	[hubsB] 2027 list unchanged: QNP, CEN, QI, Non-Hermitian (BLINH), SQT all tracked; rest out of scope
+hub	les-houches-school-of-physics-programme	ok	8	0	[hubsB] Program 2027 (crawl of 13 Mar 2026 version): Photonics&AI, NIQO, FTQC, QNEST, low-dim fluids, Adaptive Measurements/Dissipation Eng. (eqs), ONNA, trapped charged particles - all tracked; 2028 programme not yet published
+hub	iesc-carg-se-schedule-of-events	ok	2	0	[hubsB] 2027 schedule: Metasurfaces colloquium (Apr 5-9) and MesoSchool (Oct 5-15) tracked; no Quantum Technologies school listed for 2027 (cargese-qt-2027 placeholder stays TBA)
+hub	dpg-events-calendar-all-dpg-jdpg-pbh-eve	ok	3	0	[hubsB] paginated via ?b_start:int=25/50; SAMOP Hannover, SKM Regensburg, Bad Honnef 'Exciting nanostructures' school tracked; other PBH schools (ML atomistic, FIPs, degenerate quantum gases, ocean) out of scope / previously rejected; no 2027 DPG Fall Meeting announced
+hub	benasque-science-center-2028-conference-	ok	1	0	[hubsB] 2028 list: Benasque Quantum Optics 2028 (18 Jun-1 Jul) tracked; new Atomtronics 2028, QIHEP 2028, QEC workshop -> candidates; Nanolight/HDQS 2028 not yet listed
+hub	benasque-science-center-pr-ximas-confere	ok	5	0	[hubsB] Spanish upcoming list consistent with English 2027 list; Non-Hermitian workshop shown without title but same organisers (Sep 12-18)
+hub	institut-henri-poincar-thematic-programm	ok	1	0	[hubsB] Indico category 837: T3 2027 Advances in Quantum Cryptography 13 Sep-10 Dec 2027 (school 13-17 Sep; workshops 11-15 Oct, 15-19 Nov, 29 Nov-3 Dec) - matches ihp-qcrypto-2027; no registration info yet
+hub	pixeurope-eu-pic-pilot-line-training-pro	ok	0	0	[hubsB] 2 trainings listed (Barcelona 1-3 Mar 2027, Cork MTP 6-7 Apr 2027) - industry training, recorded as candidates
+hub	cornerstone-pic-bootcamp-univ-southampto	ok	0	0	[hubsB] 2027 courses: GDSFactory workshop at PW (31 Jan), ADVANCED design (9-12 Feb), CORE fab (23-24 Feb) - training courses, candidates
+hub	dipc-workshops-donostia-international-ph	ok	4	0	[hubsB] listing page fetched (Exa): QON 2027, Graphene2027, JOSEPHINE, QuAI/QUANTUMatter 2027 tracked; others out of scope
+hub	sussp-scottish-universities-summer-schoo	ok	2	0	[hubsB] SUSSP85 AI for Photonics (5-12 Jun 2027) and SUSSP86 IQN Hub (27 Jun-3 Jul 2027) tracked; SUSSP87-89 out of scope
+hub	nanoge-conferences-matsus-etc	ok	1	0	[hubsB] MATSUS Spring 27 tracked; MATSUS Fall 27 (Madrid 25-29 Oct) has no quantum-emitter symposium -> candidate; rest perovskite/energy
+hub	applied-superconductivity-conference-lis	ok	2	0	[hubsB] table updated 1 Dec 2026: EUCAS 2027 and ICSM-ICQMT 2027 tracked (ICSM abstract deadline is today 16 Dec); other entries cryo/magnet/accelerator -> candidates
+hub	kek-wpi-qup-news	ok	0	0	[hubsB] latest news 4 Nov 2026; IWSSD 2026 (27-29 Nov) and QUPosium2026 (8-10 Dec) held; no next IWSSD announced (iwssd-2027 stays candidate)
+hub	plasmonica-italian-plasmonics-nano-optic	ok	1	0	[hubsB] 2027 workshop Rende (CNR NANOTEC/UniCal), 'More info soon' - no dates; plasmonica-2027 unchanged; next school expected 2028
+hub	photonics-finland	ok	2	0	[hubsB] homepage has no event list; /events/ shows OPD2027 25-27 May 2027 Espoo (tracked) and LASER World of Photonics pavilion; suggest using /events/ URL
+hub	graphene-flagship-events	ok	1	0	[hubsB] graphene-week page still shows 2026 (Porto); official https://graphene-flagship.eu/events lists Graphene Week 2027 27-30 Sep Thessaloniki - matches graphene-week-2027; hub URL should move
+hub	premc-conferences-nanop	ok	1	0	[hubsB] NANOP 2027 Hamburg 27-29 Sep 2027, submission deadline 30 Apr 2027 - matches nanop-2027; PremC list has no other in-scope events
+hub	quantum-valley-lower-saxony-qvls-events	ok	3	0	[hubsC] QVLS calendar read via Exa: QVLS Winter School 8-12 Feb 2027 (row exists), DPG SAMOP Hannover, World of Quantum, EQTC 2027 all known; AFQC 2027 (24-25 May, Hannover, QC ecosystem festival), QVLS Quantum Day 4 May 2027 and Quantum Cannes 2027 rejected as industry/ecosystem
+hub	abbe-school-of-photonics-acp-jena-events	ok	0	0	[hubsC] ASP events page lists only defenses, colloquia, career workshops to 12 Jan 2027; no schools/conferences
+hub	mifp-mediterranean-institute-of-fundamen	ok	1	0	[hubsC] PLMCN-2027 7-10 Apr 2027 now listed in Casablanca (FSBM), Morocco, not Belgrade -> location updated; AI4ST winter school (Armenia) out of scope; events.mifp.eu DNS-blocked for WebFetch
+hub	congressi-stefano-franscini-monte-verit-	ok	2	0	[hubsC] csf-meetings.html still 2026-only; 2027 CSF programme found via Ticino Osservatorio cultural agenda (www4.ti.ch): TFLN 5-10 Sep 2027 and SiDoQu 22-25 Feb 2027 (both rows exist); other 2027 CSF meetings (black holes, fluids, biology, education) out of scope
+hub	photondelta-events	ok	1	0	[hubsC] Upcoming: PIC Summit USA 1 Feb 2027 (row exists), Photonics West, MedTech conference (previously rejected), RVO innovation mission UK (not a conference); nothing new
+hub	uni-m-nster-indico	ok	1	0	[hubsC] Indico home shows only categories; MüSIM 2027 event/4014 re-read: 16 Jun 2027, Center for Soft Nanoscience (row exists)
+hub	ieee-photonics-benelux-chapter	ok	1	0	[hubsC] photonics-benelux.org/event/ stale (latest 2025); via Exa: 2026 symposium held 23-24 Nov 2026 VU Amsterdam (aanmelder.nl/178258); host's post says 2027 symposium will be at VUB Brussels (G. Verschaffelt) -> location updated, dates TBA
+hub	swiss-academy-of-sciences-quantum-events	ok	1	0	[hubsC] Only Swiss Quantum Days 2027 (3-5 Feb, Engelberg) listed; known (invitation-only). Low yield as noted
+hub	mpi-pks-dresden-workshops-seminars	ok	1	0	[hubsC] 2027 list read: TOLIMA27 5-9 Apr (row exists); Atomic Physics 2027 (22-26 Nov, focus TBA) and other theory workshops rejected/known
+hub	eth-ong-news	ok	1	0	[hubsC] ONG news confirms TFLN conference 5-10 Sep 2027 Ascona (row tfln-2027); no other events
+hub	dpg-spring-meetings-overview	ok	2	0	[hubsC] 2028 overview: SKM Regensburg 12-17 Mar 2028, SAMOP (91st annual conf.) venue tba 20-24 Mar 2028 (rows exist); Münster 27-31 Mar 2028 meeting covers GR/hadron/plasma/theory only -> candidate
+hub	eps-events-calendar	ok	1	0	[hubsC] EPS calendar window Jun-Sep 2027: CLEO/Europe-EQEC 21-25 Jun 2027 (row exists); ANP 2027 and EuNPC 2027 nuclear physics out of scope
+hub	phantoms-foundation-conferences	ok	2	0	[hubsC] PH/index.php read: Graphene2027 25-28 May Seville, QUANTUMatter2027/QuAI 19-22 Oct San Sebastian (rows exist); IITC-MAM 2027, AI4AM2027, Nanokorea2027 out of scope
+hub	fraunhofer-iof-events	ok	0	0	[hubsC] Page still shows 2026 events only; 2027 list not yet posted
+hub	epfl-memento-photonics	ok	1	0	[hubsC] Used memento.epfl.ch/qse/ (Center for Quantum Science and Engineering) instead of home: SiDoQu-2027 (row exists), QSE lecture only; proposing URL switch
+hub	usc4sce	ok	1	0	[hubsC] 23rd US Workshop on Superconductor Electronics, Asheville NC, 6-10 Jun 2027 confirmed (row us-sce-workshop-2027)
+hub	nordita-indico	ok	2	0	[hubsC] Indico home upcoming list: 3rd Quantum Connections Winter School (3 Jan 2027) and Nordita Winter School 2027 Quantum Matters (11 Jan 2027), both rows exist
+hub	cern-th-indico	ok	2	1	[hubsC] Via Exa: TH institute QSSC 15-26 Feb 2027 (row exists, application open); DRD5 quantum-sensor events page lists MITP Mainz 'Mechanical Quantum Sensors for New Physics Searches' 18-22 Jan 2027 -> new row; ECFA WISPP/EDIT schools out of scope
+hub	tqc-archive-iaqi	ok	2	0	[hubsC] TQC 2027 Grenoble 30 Aug-3 Sep 2027 and TQC 2028 Sydney (host TBA) - both rows consistent
+hub	oist-conferences	ok	2	1	[hubsC] QuNeW 2027: oral submission deadline now 31 Dec 2026 (row had 12 Dec), posters 15 Mar, early bird 14 Apr -> updated; new OSP2028 school 'Science of Open Quantum Systems' 31 Jan-11 Feb 2028 -> new row; FQM2027, BAQ2027 etc. out of scope
+hub	lorentz-center	ok	0	0	[hubsC] workshops-2027.html shows only current workshops; /we-heraeus lists 4 WEH-Lorentz 2027 workshops, only quantum one is 'Qubits and Cones' (convex optimisation/QI theory) -> rejected
+hub	ml4q-news	ok	0	0	[hubsC] News feed: only Concepts seminar series and 2026 reports; no new 2027 events
+hub	rankprize	ok	0	0	[hubsC] /optoelectronics/2027/ not found (CRAWL_NOT_FOUND); 2026 page and annual report: seven 2027 symposia planned but topics/dates not published
+hub	quantumresearch-center-conference-list	ok	3	0	[hubsC] Aggregator (checked 11 Nov 2026): QIP, QCMC, SPW 2027, Q2B Tokyo etc. all known; QF2T, QCTiP previously rejected; nothing new
+hub	itamp-winter-school-harvard-cfa	ok	1	0	[hubsC] Winter School 'Strong Quantum Light-Matter Interactions' 14-20 Feb 2027 confirmed (row exists)
+hub	squad-germany-events	ok	3	0	[hubsC] Lists PW 2027, WEH Entanglement 14-17 Feb, QR.N repeater workshop 18-19 Feb, QIP, SAMOP (all known); Quantum Australia Conference 2027 (17-18 Feb, Sydney) industry -> candidate
+hub	qrn-events	ok	1	0	[hubsC] Only QR.N repeater workshop 18-19 Feb 2027 Bad Honnef (row exists); read via Exa
+hub	swiss-quantum-days	ok	2	0	[hubsC] SQD 2027 3-5 Feb (invitation-only) and Swiss Quantum Winter School 1-2 Feb 2027, Engelberg - both rows exist
+hub	dops-activities	ok	1	0	[hubsC] National Optics Congress 2027, 7-8 Apr 2027, SDU Odense confirmed (row exists)
+hub	telluride-workshops	ok	3	1	[hubsC] WebFetch DNS-blocked, Exa fetch CRAWL_NOT_FOUND on /workshops; read via Exa search of registration.telluridescience.org (root lists 2027 workshops): LMI-nano 12-16 Jul and Exciton/Photon 4-8 Oct 2027 confirmed; new row for 'From Luminescent Quantum Dots to Light Emitters' 11-14 Oct 2027; polariton chemistry / molecular qubit workshops rejected
+hub	optecnet-events	ok	1	0	[hubsC] 7. OptecNet Jahrestagung 20-21 Apr 2027 Aachen, early bird until 10 Feb 2027 confirmed (row exists)
+query	integrated quantum photonics conference 2026	ok	6	0	[queries] all 2026 hits past (QPS2026, IPR 2026, INGEN2026, EPIC 2026, Riga Baltic QP conf Feb 2026); nothing new upcoming
+query	integrated quantum photonics conference 2027	ok	3	0	[queries] AQTI 2027 (tracked), Photonics Spectra virtual summit (vendor webinar), IPR (in apc-2027)
+query	integrated quantum photonics workshop 2026	ok	5	0	[queries] Jena Photonics in Quantum Computing (QPIH, tracked series), Trento 1-day QP workshop (candidate), PIXEurope Cambridge (past)
+query	integrated quantum photonics workshop 2027	ok	0	0	[queries] no 2027 workshop announced; journal special issues only
+query	integrated quantum photonics summer school 2026	ok	4	0	[queries] Malaga microcredential, ChipLight school, AQUARiQ (tracked), DTU QISLM (tracked) - all 2026/past
+query	integrated quantum photonics summer school 2027	ok	0	0	[queries] only ISS:IQP Bristol 2023 (already rejected candidate)
+query	integrated quantum photonics winter school 2026	ok	3	0	[queries] Sheffield QON WS (tracked), CQN WS (tracked), Skoltech (already candidate)
+query	integrated quantum photonics winter school 2027	ok	1	0	[queries] Sheffield 5th QON Winter School 2027 (tracked)
+query	integrated quantum photonics symposium 2026	ok	3	0	[queries] IPR 2026, Optica Quantum Industry Summit (past), Michigan seminar - nothing new
+query	integrated quantum photonics symposium 2027	ok	1	0	[queries] ICMAT 2027 symposium G3 (tracked as icmat-2027)
+query	single-photon detectors conference 2026	ok	3	0	[queries] SPW 2026 (past), SPS Annual Meeting 2026 (past, general physics), NPL York workshop (tracked)
+query	single-photon detectors conference 2027	ok	1	1	[queries] International Workshop on New Photon-Detectors PD2027 (IHEP, China) -> added pd-2027 as candidate row
+query	single-photon sources workshop 2026	ok	2	0	[queries] SPW 2026 Naples and CEWQO30 - past
+query	single-photon sources workshop 2027	ok	1	0	[queries] NPL single-photon measurement workshop (tracked as npl-single-photon-workshop-next)
+query	single-photon detectors summer school 2026	ok	2	0	[queries] <Q|School CU Boulder (tracked), EPFL MICRO-635 (already rejected candidate)
+query	single-photon sources and detectors summer school 2027	ok	1	0	[queries] no 2027 school announced; <Q|School tracked; KTH course SK2900 is a credit course
+query	superconducting nanowire single-photon detector winter school 2026	ok	1	0	[queries] only Sheffield QON WS 2026 (past)
+query	single-photon sources winter school 2027	ok	1	0	[queries] Sheffield 5th QON WS 2027 (tracked)
+query	single-photon detectors symposium 2026 SNSPD SPAD	ok	0	0	[queries] talks/reviews only, no symposium
+query	single-photon sources symposium 2027	ok	0	0	[queries] no event hits; review papers only
+query	quantum optics conference 2027	ok	2	0	[queries] Optica Quantum 2.0 2027, AQTI 2027 - both tracked
+query	nonlinear optics conference 2027	ok	3	0	[queries] Optica NLO 2027 (tracked placeholder), APC 2027 (tracked), OPAL 2027 (candidate - generic IFSA conf co-located with tracked AQTI)
+query	squeezed light workshop 2027	ok	0	0	[queries] no 2027 squeezed-light event; JILA Quantum Light 2024 / CNR-INO 2025 one-offs
+query	quantum optics workshop 2026	ok	4	0	[queries] CEWQO30, QuantumCavities QC26 (invitation-only), BeyondC winter workshop, PREIN workshop - all 2026/past
+query	nonlinear optics summer school 2027	ok	2	0	[queries] Purdue Chautauqua (no 2027 posted; candidate), Lake Como MLPH 2026 and Sao Paulo school 2026 past
+query	quantum optics summer school 2027	ok	0	0	[queries] no 2027 school beyond tracked ones; QOQM 2025 already candidate
+query	quantum optics winter school 2027	ok	1	0	[queries] Sheffield 5th QON WS (tracked); McMaster course outlines irrelevant
+query	squeezed light quantum noise symposium 2026	ok	0	0	[queries] seminars/papers only
+query	nonlinear and quantum optics symposium 2027	ok	1	0	[queries] OPAL 2027 only (candidate)
+query	nonlinear optics winter school 2026	ok	2	0	[queries] Andalo NL Photonics WS (tracked), Arizona OSWS (undergraduate; candidate)
+query	continuous-variable quantum optics squeezed states conference 2027	ok	0	0	[queries] Frontiers research topics only
+query	integrated quantum photonics call for papers 2027	ok	0	0	[queries] journal calls only (Springer collection, IEEE JQE, MDPI) -> candidate
+query	integrated quantum photonics call for abstracts 2027	ok	0	0	[queries] journal calls + Horizon CL4 funding call only
+query	integrated quantum photonics registration open 2027	ok	0	0	[queries] no event hits (CORDIS projects)
+query	single-photon detectors call for papers 2027	ok	0	0	[queries] journal special issues only (MDPI Sensors, Discover Sensors, AIP)
+query	single-photon sources call for abstracts 2027	ok	0	0	[queries] journal calls (Springer collection, OME feature issue) only
+query	single photon workshop registration open 2027	ok	1	0	[queries] SPW 2027 Singapore tracked; NPL workshop tracked
+query	quantum optics conference 2028	ok	1	0	[queries] Obergurgl ICQO 2028 expected (tracked obergurgl-qo-2028); nothing new
+query	integrated quantum photonics summer school 2028	ok	0	0	[queries] nothing announced
+query	"single photon workshop 2029 OR ""single-photon"" conference 2028"	ok	0	0	[queries] nothing announced for 2028/2029
+query	International Workshop on New Photon-Detectors PD27 Beijing 2027	ok	1	0	[queries] follow-up: CERN Courier says May 2027 Beijing; IHEP indico (via Exa) says 20-25 Apr 2027
+query	Optical Sciences Winter School 2027 University of Arizona	ok	0	0	[queries] follow-up: undergraduate school, no 2027 edition posted -> candidate
+query	Chautauqua nonlinear optics Purdue 2027 short course	ok	0	0	[queries] follow-up: latest edition 2025; no 2027 posted -> candidate
+query	QuantumCavities workshop WACQT 2028 Gothenburg	ok	0	0	[queries] follow-up: QC26 invitation-only; no next edition -> candidate
+query	[Exa] international workshop on single-photon generation and detection technologies, similar to the Single Photon Workshop, 2027 edition	ok	6	0	[queries] WEH SNSPD, QON 2027, SPIE OP27 QCQI, SPW-related - all tracked; GMEPQT (already rejected), Alabama Quantum Workshop (candidate)
+query	[Exa] conference similar to Gordon Research Conference Quantum Photonics: small focused meeting on photonic quantum technologies in 2027	ok	9	0	[queries] WEH photonic QI, QPAIN, META workshop, SPW2027, QON, Benasque QNP, ECIO27, ONNA27, SFQO - all tracked
+query	[Exa] European conference similar to CLEO/Europe-EQEC on lasers, quantum electronics and quantum optics, 2027 call for papers	ok	7	0	[queries] OPAL (candidate), OMN, ECIO, ICTON, MIPRO OPEL, QSL, Optica Quantum - tracked; re-verified several rows
+query	[Exa] conference similar to ECIO European Conference on Integrated Optics: European meeting on photonic integrated circuits and integrated photonics in 2027	ok	8	0	[queries] PIC Intl, PIC Summit EU, EPIC imec, OMN, E-MRS, NUSOD, CLEO/Europe tracked; AICOPL2027 (predatory, candidate)
+query	[Exa] conference similar to Optica Quantum 2.0: international conference on quantum technologies with photons, quantum computing, networking and sensing, 2027	ok	7	0	[queries] QuNeW, AQTI, ICNNQ@OPIC, ICTON, QCMC, QSL tracked; GMEPQT and QWT27 already rejected
+query	[Exa] upcoming 2027 workshop on squeezed light and quantum optics in Europe	ok	8	1	[queries] CEWQO31 official site found (update), NIQO, SFQO, Les Houches EQS, QON, Sheffield, ONNA tracked; Aalto OQS spring school 2027 added (low relevance); Benasque AMO-gravity out of scope
+query	[Exa] international conference or school on nonlinear optics and quantum light (parametric down-conversion, frequency combs, squeezing) taking place in 2027	ok	8	1	[queries] Microcomb2027 (EPFL, Saanen) NEW -> added; ALPS2027@OPIC dup; NL Photonics WS, NIQO, Photonica, NOEKS 18, APC NP, CLEO/Europe tracked
+query	[Exa] 2027 summer school on quantum optics and quantum photonics for PhD students in Europe, applications open	ok	6	1	[queries] QT Future Ljubljana school+workshop 2027 added (low relevance); NanoQI'27, NIQO, Les Houches EQS & Q-NEST, QuNeSS tracked
+query	[Exa] 8th International Workshop on New Photon-Detectors PD27 Beijing May 2027 official website	ok	1	0	[queries] IHEP indico event 31272 found (placeholder page, dates 2027-04-20..25); used for pd-2027 row
+gap	opic-2027 abstract deadline	ok	1	0	[queries] ICNNQ@OPIC2027 extended its submission deadline to 2026-12-28 (main OPIC deadline 2026-12-11 passed); row left unchanged, consider noting extension
+reverify	anzcop-2026	ok	1	0	[reverifyA] Official ANZOS page confirms 6-11 Dec 2026, Univ. of Sydney; event now past
+reverify	les-houches-trapped-charged-particles-2027	ok	1	0	[reverifyA] Indico confirms 11-22 Jan 2027; applications now closed
+reverify	quantum-networks-summit-2027	ok	1	0	[reverifyA] 7-8 Apr 2027 confirmed; venue Palais des Congres de Paris; early registration still advertised as open
+reverify	spie-ds-2027	ok	1	0	[reverifyA] 18-22 Apr 2027 Orlando confirmed; manuscripts due 31 Mar 2027; registration now open
+reverify	ieee-siphotonics-2027	ok	1	0	[reverifyA] 11-14 Apr 2027 Taipei confirmed; submission closed, author notices sent 10 Dec 2026; hotel block Grand Hyatt Taipei
+reverify	pqe-2027	ok	1	0	[reverifyA] 4-8 Jan 2027 Snowbird confirmed; fee rises on 3 Jan
+reverify	quantum-connections-ws-2027	ok	1	0	[reverifyA] site live, registration page still open; school starts 3 Jan 2027
+reverify	sqrw-2027	ok	1	0	[reverifyA] 15-17 Mar 2027 confirmed; registration at capacity (waiting list), closes 31 Jan 2027
+reverify	trnm-xii-2027	ok	1	0	[reverifyA] 9-11 Feb 2027 Levi confirmed; official title is 'Towards Rationality in Two-Dimensional Nanomaterials'; registration closed 22.11.26
+reverify	nordita-winter-school-2027	ok	1	0	[reverifyA] 11-22 Jan 2027 Stockholm confirmed; application deadline 29 Nov passed
+reverify	dpg-samop-2027	ok	1	0	[reverifyA] 28 Feb-5 Mar 2027 Hannover confirmed on DPG site
+reverify	mauterndorf-2027	ok	1	0	[reverifyA] 14-19 Feb 2027 confirmed; abstract deadline (ext.) 4 Dec passed; early bird 22 Dec 2026
+reverify	spie-oo-2027	ok	1	0	[reverifyA] 5-8 Apr 2027 Prague confirmed; post-deadline submissions accepted only until 9 Dec
+reverify	eqep-2026	ok	1	0	[reverifyA] event 10-11 Dec 2026 at C2N now past
+reverify	sheffield-qon-winter-school-2027	ok	1	0	[reverifyA] 20-22 Jan 2027 confirmed; poster deadline 15 Dec passed; registration open to 15 Jan 2027
+reverify	icsm-icqmt-2027	ok	1	0	[reverifyA] abstract deadline 16 Dec 2026 (today, still open); early reg 19 Feb, normal reg 19 Mar 2027; venue Liberty Lykia Hotel
+reverify	matsus-spring-2027	ok	1	0	[reverifyA] 19-23 Apr 2027 WTC Barcelona confirmed; early reg 18 Dec 2026, poster abstracts 8 Mar 2027
+reverify	photonics-north-2027	ok	1	0	[reverifyA] 8-11 Jun 2027 Rogers Centre Ottawa; submission closes 20 Dec 2026
+reverify	mipro-opel-2027	ok	1	0	[reverifyA] abstract 28 Dec 2026, full paper 20 Jan 2027, early bird to 17 May 2027 confirmed
+reverify	bqit-2027	ok	1	0	[reverifyA] 26-28 Apr 2027; early bird 8 Jan, poster abstracts 12 Mar, hybrid tickets 9 Apr confirmed
+reverify	sbdd-xxxi-2027	ok	1	0	[reverifyA] 10-12 Mar 2027; abstract 8 Jan, late poster 29 Jan, reg deadline 26 Feb confirmed
+reverify	moriond-meso-2027	ok	1	0	[reverifyA] 7-14 Mar 2027 confirmed; Meso abstract deadline 10 Jan 2027 (FAQ lists application deadline 24 Jan 2027)
+reverify	mrs-spring-2027	ok	1	0	[reverifyA] 5-9 Apr 2027 Seattle; Breaking News abstracts open 17 Dec 2026, close 13 Jan 2027; early bird to 11 Feb 2027; registration opens early Jan
+reverify	rptu-cavity-week-2027	ok	1	0	[reverifyA] 15-19 Feb 2027 confirmed; application by email until 15 Jan 2027
+reverify	icmat-2027	ok	1	0	[reverifyA] 5-9 Jul 2027 Suntec Singapore confirmed (deadline page not reachable; deadlines unchanged)
+reverify	spp12-2027	ok	1	0	[reverifyA] key dates confirmed: abstract 24 Jan, early bird 15 Apr, reg 23 May 2027
+reverify	qtnqs-2027	ok	1	0	[reverifyA] 15-16 Feb 2027 Sherbrooke confirmed; registration to 29 Jan 2027
+reverify	ml4q-platforms-course-2027	ok	1	0	[reverifyA] 5-12 Mar 2027; registration open until 31 Jan 2027; sites now include Duesseldorf
+reverify	swiss-quantum-winter-school-2027	ok	1	0	[reverifyA] 1-2 Feb 2027 Engelberg (Hotel Terrace) confirmed
+reverify	optica-quantum-2027	ok	1	0	[reverifyA] 6-10 Jun 2027 Bella Center Copenhagen; submission 9 Feb 2027; advance reg 23 Apr 2027
+reverify	bn-workshop-2027	ok	1	0	[reverifyA] 10-14 May 2027 Warsaw; abstract 14 Feb 2027; registration TBA
+reverify	aqti-2027	ok	1	0	[reverifyA] 3-5 May 2027 Geneva; abstract 15 Feb, early bird 30 Mar, camera-ready 5 Apr 2027 confirmed (IFSA event)
+reverify	spie-op-2027	ok	1	0	[reverifyA] abstract due 17 Feb 2027, manuscripts 11 Aug 2027
+reverify	oecc-2027	ok	1	0	[reverifyA] paper deadline 21 Feb 2027; early reg 1 Apr-30 May 2027 confirmed
+reverify	owtnm	ok	1	0	[reverifyA] 24-26 May 2027 Prague; submission/early reg open Dec 2026; paper 10 Mar, reduced fee 15 Apr 2027
+reverify	quantum-connections-2027	ok	1	0	[reverifyA] organizer post confirms school & registration link; no new dates shown
+reverify	eucas-2027	ok	1	0	[reverifyA] 5-10 Sep 2027 Heidelberg; submissions 4 Jan-17 Mar 2027, registration opens 4 Jan 2027
+reverify	jeppix-pic-concepts-2027-03	ok	1	0	[reverifyA] 22-23 Mar 2027 Eindhoven; registration 'will open shortly'
+reverify	qsl-2027	ok	1	0	[reverifyA] 20-21 Apr 2027 JKU Festsaal; submission deadline 26 Mar 2027 confirmed; free
+reverify	icton-2027	ok	1	0	[reverifyA] 4-8 Jul 2027 Ischia; submissions by 31 Mar 2027, post-deadline to 1 Jun 2027
+reverify	icqe	ok	1	0	[reverifyA] 13-16 Jun 2027 MIT; abstract deadline 1 Apr 2027 (Indico)
+reverify	spie-sensors-imaging-2027	ok	1	0	[reverifyA] 13-16 Sep 2027 Stockholm; abstracts 7 Apr 2027, manuscripts 25 Aug 2027, registration opens May 2027
+reverify	weh-schroedinger-cats-2027	ok	1	0	[reverifyA] 11-16 Apr 2027 Bad Honnef confirmed; no application deadline published yet
+reverify	aqis-2027	ok	1	0	[reverifyA] 23-27 Aug 2027 Univ. Tsukuba Hall announced by organizer Y. Shikano (LinkedIn, Quantiki); aqis-conf.org still shows 2026 ('See you at AQIS 2027')
+reverify	photonics-west-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (dates 30 Jan-4 Feb 2027 confirmed)
+reverify	icfo-wits-school-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (application closed 13 Sep; event 18-22 Jan 2027)
+reverify	qip-2027	ok	1	0	[reverifyB] early-bird registration closes 31 Dec 2026 (was 20 Dec); poster deadline 4 Dec passed; registration closes 20 Jan 2027
+reverify	ictp-winter-college-optics-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	aps-summit-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (early bird 25 Feb 2027 confirmed)
+reverify	les-houches-photonics-ai-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change; school fully booked, applications closed
+reverify	q2b-chicago-2026	ok	1	0	[reverifyB] event ended 10 Dec 2026 -> archived
+reverify	ieee-qcnc-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	eftf-ifcs-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	cleo-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	dpg-skm-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (abstracts closed 1 Dec; early bird 8 Feb; regular reg 10 Mar 2027)
+reverify	mpipks-tolima-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	weh-entanglement-2027	ok	1	0	[reverifyB] application deadline 9 Dec 2026 passed, event ahead -> cfp_closed
+reverify	opic-2027	ok	1	0	[reverifyB] submission deadline extended 11 Dec -> 28 Dec 2026; registration opens 20 Jan 2027
+reverify	optica-design-fab-2027	ok	1	0	[reverifyB] extended submission deadline 15 Dec 2026 passed -> cfp_closed
+reverify	quantum-days-2027	ok	1	0	[reverifyB] poster abstract submission open until 8 Jan 2027 -> cfp_open; early bird 17 Dec 2026 confirmed; official site 2027.quantumdays.ca
+reverify	uibk-mqst-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (registration deadline 18 Dec 2026 confirmed)
+reverify	piers-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	les-houches-lowdim-fluids-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (registration by 3 Jan 2027 via dyn1d-houches.sciencesconf.org)
+reverify	sussp85-ai-photonics-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	dgao-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (abstracts by 10 Jan 2027; early bird 18 Apr 2027)
+reverify	csw-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	ampd-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	josephine-workshop-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (registration deadline 'April 2027', no exact date)
+reverify	filos-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	cleo-europe-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (submission closes 25 Jan 2027, no extensions)
+reverify	tfln-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (abstracts 25 Nov 2026-31 Jan 2027; registration opens Mar 2027)
+reverify	telluride-lmi-nano-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	swiss-quantum-days-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (invitation/nomination only)
+reverify	optecnet-jahrestagung-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	itamp-winter-school-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (dates confirmed on ITAMP winter-school listing; a lecturer post cites registration deadline 01/02/2027, not confirmed on official page)
+reverify	cern-th-qssc-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (application currently open, no deadline stated)
+reverify	qrn-repeater-workshop-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	sidoqu-2027	ok	1	0	[reverifyB] abstract deadline 24 Nov 2026 (passed), registration deadline 22 Dec 2026 now published -> cfp_closed
+reverify	metamaterials-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	ipr-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	ecio-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	sioe-2027	ok	1	0	[reverifyB] abstract submission deadline 1 Feb 2027 now published (email submission)
+reverify	weh-qt-atomic-armenia-2027	ok	1	0	[reverifyB] dates confirmed; website set to dedicated event page
+reverify	frontiers-lmi-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	noma-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change
+reverify	plmcn-2027	ok	1	0	[reverifyB] VENUE CHANGE: now Casablanca, Morocco (FSBM), same dates 7-10 Apr 2027 (previously Belgrade)
+reverify	pic-international-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (registration open)
+reverify	nrw-nano-2027	ok	1	0	[reverifyB] re-verified 2026-12-16, no change (28-29 Sep 2027 confirmed by organiser NMWP.NRW; nanoconference.de not yet updated)
+reverify	qno-2026	ok	1	0	[reverifyC] official site still shows 7-10 Dec 2026; event over
+reverify	quantum-innovation-2026	ok	1	0	[reverifyC] site news 2026-12-14: concluded
+reverify	quantum-optics-latam-2026	ok	1	0	[reverifyC] 7-11 Dec 2026 confirmed; registration closed; event over
+reverify	ofc-2027	ok	1	0	[reverifyC] 7-11 Mar 2027 LA confirmed; registration open, early-bird rates until 5 Feb 2027 confirmed
+reverify	manep-winter-school-2027	ok	1	0	[reverifyC] 10-15 Jan 2027 Saas-Fee confirmed
+reverify	sqst-2027	ok	1	0	[reverifyC] official page JS-rendered (only COMSNETS 5-9 Jan 2027 header visible); Quantiki listing by organiser confirms 9-10 Jan 2027, paper deadline 5 Nov 2026
+reverify	weh-quantum-magnonics-2027	ok	1	0	[reverifyC] 877th WEH seminar 31 Jan-5 Feb 2027 Bad Honnef confirmed
+reverify	nwo-physics-2027	ok	1	0	[reverifyC] 19-20 Jan 2027 confirmed (strategic evening 18 Jan)
+reverify	gdr-teq4-2027	ok	1	0	[reverifyC] postponed edition 27-29 Jan 2027 ENS Paris-Saclay confirmed; abstract+registration closed 27 Nov 2026
+reverify	obergurgl-ceqm-2027	ok	1	0	[reverifyC] 8-12 Feb 2027, application deadline 30 Nov 2026 confirmed on UIBK events list
+reverify	nanoplasmeta-2027	ok	1	0	[reverifyC] 25-27 Feb 2027 Valletta; paper deadline 3 Dec 2026, camera-ready/registration 8 Jan 2027 confirmed
+reverify	weh-driven-systems-2027	ok	1	0	[reverifyC] 878th WEH seminar 10-12 Feb 2027 confirmed
+reverify	iisw-2027	ok	1	0	[reverifyC] 13-17 Jun 2027 Whistler confirmed; abstracts were due 10 Dec 2026
+reverify	qunew-2027	ok	1	0	[reverifyC] official timeline: oral deadline 31 Dec 2026, poster 15 Mar 2027, EB 14 Apr, reg closes 12 May
+reverify	epixfab-asia-europe-2026	ok	1	0	[reverifyC] course 16-17 Dec, symposium 18 Dec 2026 Bengaluru (hybrid) confirmed
+reverify	les-houches-niqo-2027	ok	1	0	[reverifyC] 18-23 Apr 2027 Les Houches confirmed; deadline not visible on fetched pages (WebFetch DNS-blocked for sciencesconf), kept 2026-12-18
+reverify	ieee-qpain-2027	ok	1	0	[reverifyC] 31 Mar-3 Apr 2027; paper deadline 20 Dec 2026, registration 20 Feb 2027 confirmed
+reverify	qsys-2027	ok	1	0	[reverifyC] 24-27 May 2027; paper deadline 20 Dec 2026 confirmed; author reg TBA
+reverify	benasque-qnp-2027	ok	1	0	[reverifyC] 28 Mar-2 Apr 2027; abstract 8 Jan, fee change 14 Feb, application 28 Feb confirmed
+reverify	quantum-ideas-factory-2027	ok	1	0	[reverifyC] 7-10 Mar 2027 Jena; application deadline 8 Jan 2027 confirmed
+reverify	qvls-winter-school-2027	ok	1	0	[reverifyC] 8-12 Feb 2027 Hannover; registration until 10 Jan 2027 confirmed
+reverify	cqn-winter-school-2027	ok	1	0	[reverifyC] 11-15 Jan 2027 via Zoom confirmed; no registration deadline shown
+reverify	nitrides-new-light-2027	ok	1	0	[reverifyC] 3-5 Mar 2027 Berlin; 1st abstract deadline 7 Dec passed, 2nd deadline 15 Jan 2027 (subject to availability) still open
+reverify	top-conference-2027	ok	1	0	[reverifyC] 23-24 Feb 2027 Mercure London Earls Court; student poster deadline 15 Jan confirmed
+reverify	emrs-spring-2027	ok	1	0	[reverifyC] 17-21 May 2027 Strasbourg; abstract deadline 20 Jan 2027 confirmed (no late submissions)
+reverify	graphene-2027	ok	1	0	[reverifyC] 25-28 May 2027 Seville confirmed; abstracts page empty in fetch, deadline unchanged
+reverify	dops-noc-2027	ok	1	0	[reverifyC] 7-8 Apr 2027 SDU Odense; abstract by 31 Jan, sign-up closes 31 Mar confirmed
+reverify	pic-summit-usa-2027	ok	1	0	[reverifyC] 1 Feb 2027 Plug and Play Center Sunnyvale confirmed
+reverify	valencia-qn-spin-photon-2027	ok	1	0	[reverifyC] 4-5 Feb 2027 ADEIT Valencia confirmed
+reverify	meta-2027	ok	1	0	[reverifyC] 13-16 Jul 2027 Niagara Falls; submission 12 Feb, early reg until 23 Apr 2027 confirmed
+reverify	omn-2027	ok	1	0	[reverifyC] 20-24 Jun 2027 Stockholm; CFP opens 15 Jan 2027, abstract deadline 15 Feb, EB 30 Apr confirmed (status upcoming correct)
+reverify	epic-imec-2027	ok	1	0	[reverifyC] 16-17 Feb 2027 imec Leuven confirmed, agenda published
+reverify	benasque-cen-2027	ok	1	0	[reverifyC] abstract 19 Feb, fee change 12 Mar, application 10 May confirmed
+reverify	prisma-school-2027	ok	1	0	[reverifyC] 22-26 Feb 2027 JGU Mainz; registration open, no deadline shown
+reverify	ep2ds-mss-2027	ok	1	0	[reverifyC] 25-30 Jul 2027 Matsue confirmed; site says abstract submission dates to be announced
+reverify	apc-2027	ok	1	0	[reverifyC] 18-22 Jul 2027 Auckland; deadline 16 Mar 2027 confirmed
+reverify	nlphotonics-winter-school-2027	ok	1	0	[reverifyC] 21-26 Mar 2027 Andalo confirmed; first-come pre-registration, no deadline shown
+reverify	cargese-metasurfaces-2027	ok	1	0	[reverifyC] PAM27 4-10 Apr 2027 Cargese confirmed; talks invited only; fee not yet available
+reverify	bad-honnef-nanostructures-2027	ok	1	0	[reverifyC] 11-16 Jul 2027 Physikzentrum Bad Honnef confirmed
+reverify	nqcc-scalability-2027	ok	1	0	[reverifyC] Oxford, poster session Wed 1 Apr 2027 (Mathematical Institute) consistent; tickets GBP300; poster EOI via registration
+reverify	grc-superconductivity-2027	ok	1	0	[reverifyC] 2-7 May 2027 Les Diablerets; application deadline 4 Apr 2027 confirmed
+reverify	opd-2027	ok	1	0	[reverifyC] 25-27 May 2027 Dipoli Espoo; EB until 8 Apr 2027 confirmed; late registration until event
+reverify	kobit-11-2027	ok	1	0	[reverifyC] 6-7 May 2027 Bolu; poster deadline 15 Apr 2027; oral submissions not yet open
+reverify	photonics-west-2028	ok	1	0	[reverifyC] SPIE page shows only PW 2027 (30 Jan-4 Feb 2027); 2028 dates not yet announced, TBA kept
+series	2d-tmds	ok	1	0	[seriesA] 2dtmds2027.com confirms 27 Jun-1 Jul 2027 Churchill College Cambridge; abstract deadline not posted
+series	3dmm2o-conference	ok	1	0	[seriesA] row 3dmm2o-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	acp	ok	1	0	[seriesA] acpconf.com still shows ACP 2026 (Hangzhou, 1-4 Nov 2026, done); ACP 2027 not announced -> acp-2027 stays TBA
+series	ampd	ok	1	0	[seriesA] row ampd-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	anzcop	ok	1	0	[seriesA] ANZCOP 2026 Sydney (6-11 Dec) has ended -> anzcop-2026 archived, next_expected moved to existing placeholder anzcop-2027; ANZOS lists no 2027 edition yet (quantum.info lists ANZCOP 2027 Perth, TBA - secondary, unconfirmed)
+series	apc	ok	1	0	[seriesA] row apc-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	aps-qis	ok	1	0	[seriesA] row aps-qis-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	aps-summit	ok	1	0	[seriesA] row aps-summit-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	aqis	ok	1	0	[seriesA] aqis-conf.org: 'See you at AQIS 2027'; no AQIS27 site yet, row (Tsukuba 23-27 Aug) unchanged
+series	aqti	ok	1	0	[seriesA] row aqti-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	asc	ok	1	0	[seriesA] row asc-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	aurora-quantum-school	ok	1	0	[seriesA] Only AQUARiQ 2026 (Innsbruck) pages found; 2nd Aurora quantum school not announced
+series	bad-honnef-nanostructures	ok	1	0	[seriesA] row bad-honnef-nanostructures-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	bad-honnef-photonics	ok	1	0	[seriesA] appliedphotonics.de still shows 2026 programme; 2027 dates TBA
+series	benasque-cen	ok	1	0	[seriesA] Benasque 2027 list confirms CEN 31 May-3 Jun 2027; row current
+series	benasque-qi	ok	1	0	[seriesA] Benasque 2027 list confirms Quantum Information 20 Jun-9 Jul 2027; row current
+series	benasque-qnp	ok	1	0	[seriesA] Benasque 2027 list confirms Quantum Nanophotonics 28 Mar-2 Apr 2027; row current
+series	benasque-qsi	ok	1	0	[seriesA] row benasque-qo-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	benasque-sqt	ok	1	0	[seriesA] Benasque 2027 list confirms SQT school 21 Sep-1 Oct 2027; row current
+series	bepom	ok	1	0	[seriesA] bepom.org still shows 7th edition 25 Sep 2026; 2027 not announced
+series	bn-workshop	ok	1	0	[seriesA] row bn-workshop-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	bqit	ok	1	0	[seriesA] row bqit-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	cargese-metasurfaces	ok	1	0	[seriesA] row cargese-metasurfaces-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	cargese-qt	ok	1	0	[seriesA] IESC homepage has no QT school 2027 news; consistent with 2028-at-earliest note
+series	ccw-london	skipped	0	0	[seriesA] not_tracked series (out of scope/one-off); nothing to check
+series	cewqo	ok	1	0	[seriesA] Found official CEWQO31 site cewqo31.faj.org.pl (Torun 14-18 Jun 2027): early-bird oral/poster submission deadline 9 Apr 2027, late posters 1 Jun; submission not yet open -> website + abstract_deadline updated
+series	cleo	ok	1	0	[seriesA] cleoconference.org confirms 2-7 May 2027 Long Beach; row current
+series	cleo-europe	ok	1	0	[seriesA] cleoeurope.org confirms 21-25 Jun 2027 ICM Munich; row current
+series	cleo-pr	ok	1	0	[seriesA] row cleo-pr-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	cqn-winter-school	ok	1	0	[seriesA] cqn-erc page confirms 2027 Winter School 11-15 Jan 2027 via Zoom; row current
+series	csw	ok	1	0	[seriesA] row csw-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	damop	ok	1	0	[seriesA] aps.org confirms DAMOP 2027 31 May-4 Jun Chicago; abstract deadline not yet posted
+series	dgao	ok	1	0	[seriesA] row dgao-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	dokdok	ok	1	0	[seriesA] ASP Jena page: DoKDoK 2026 over (17-21 Aug, Gera), 'see you next year'; 2027 dates TBA
+series	dops-noc	ok	1	0	[seriesA] row dops-noc-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	dpg-samop	ok	1	0	[seriesA] row dpg-samop-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	dpg-skm	ok	1	0	[seriesA] row dpg-skm-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	dutch-photonics-event	ok	1	0	[seriesA] row dutch-photonics-event-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	ecio	ok	1	0	[seriesA] ecio-conference.org confirms ECIO27 24-27 May 2027 DTU Lyngby; row current
+series	ecoc	ok	1	0	[seriesA] ecoc2027.org confirms 10-14 Oct 2027 Milano; row current
+series	eftf-ifcs	ok	1	0	[seriesA] row eftf-ifcs-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	egas	ok	1	0	[seriesA] egas58.org confirms 15-19 Aug 2027 Lund; deadlines not posted
+series	emrs-fall	ok	1	0	[seriesA] row emrs-fall-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	emrs-spring	ok	1	0	[seriesA] row emrs-spring-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	eosam	ok	1	0	[seriesA] EOS page confirms EOSAM 2027 Wroclaw 27-30 Sep; deadlines not posted
+series	ep2ds-mss	ok	1	0	[seriesA] row ep2ds-mss-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	epic-imec	ok	1	0	[seriesA] row epic-imec-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	epic-manufacturing	skipped	0	0	[seriesA] not_tracked series (out of scope/one-off); nothing to check
+series	epic-quantum	ok	1	0	[seriesA] row epic-quantum-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	epixfab-asia-europe	ok	1	0	[seriesA] 2026 edition running now (course 16-17 Dec, symposium 18 Dec, Bengaluru hybrid) -> status ongoing; 2027 edition not yet announced
+series	epixfab-sp-summer-school	ok	1	0	[seriesA] epixfab.eu events page lists only Asia-Europe 2026; summer school 2027 still TBA
+series	eqep	ok	1	0	[seriesA] EQEP 2026 Palaiseau (10-11 Dec) has passed -> eqep-2026 archived, next_expected moved to existing placeholder eqep-2027; no 2027 host announced on series site
+series	eqtc	ok	1	0	[seriesA] Quantum Flagship (2 Dec 2026) + QuIC event page confirm EQTC 2027 Athens 8-11 Nov 2027; no dedicated site/CFP yet
+series	erice-quantum-photonics	ok	1	0	[seriesA] row erice-quantum-photonics-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	eslw	ok	1	0	[seriesA] eslw.eu still shows ESLW 2026 Madrid; 2027 host not announced (expect right after ECOC 2027 Milano 10-14 Oct)
+series	eucas	ok	1	0	[seriesA] row eucas-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	europhoton	ok	1	0	[seriesA] Europhoton 2026 Arcachon (21-25 Sep) done; 2028 edition not announced, placeholder stays
+series	fio	ok	1	0	[seriesA] row fio-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	fns	ok	1	0	[seriesA] INL page: FNS 2027 Braga 28 Jun-1 Jul; abstract portal opens mid-January 2027
+series	for5044-polar-oxides-school	ok	1	0	[seriesA] row for5044-polar-oxides-school-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	frontiers-lmi	ok	1	0	[seriesA] row frontiers-lmi-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	gaas-qd-workshop	ok	1	0	[seriesA] gaasqd2026.fhv.at confirms 5th workshop 2027 in Cambridge; no dates/site yet
+series	gdr-teq	ok	1	0	[seriesA] row gdr-teq4-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	glasgow-eqt-summer-school	ok	1	0	[seriesA] Only 2026 page (25-26 Jun 2026) exists; 2027 edition not announced
+series	glasgow-qnw	ok	1	0	[seriesA] SM2Q2026 + 1st Glasgow Quantum Summit held 2-4 Dec 2026; 2027 edition not announced
+series	graphene-conf	ok	1	0	[seriesA] row graphene-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	graphene-week	ok	1	0	[seriesA] row graphene-week-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	grc-computational-optics	ok	1	0	[seriesA] row grc-computational-optics-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	grc-hybrid-sc-sm	ok	1	0	[seriesA] row grc-hybrid-sc-sm-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	grc-mech-quant	ok	1	0	[seriesA] grc.org series page: last held 2026, 24-month cycle, 2028 not yet listed
+series	grc-metamaterials	ok	1	0	[seriesA] row grc-metamaterials-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	grc-plasmonic-processes	ok	1	0	[seriesA] row grc-plasmonic-processes-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	grc-plasmonics-nano	ok	1	0	[seriesA] grc.org series page: last held 2026 (19-24 Jul), 2028 not yet listed
+series	grc-qclm	ok	1	0	[seriesA] row grc-qclm-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	grc-quantum-science	ok	1	0	[seriesA] grc.org series page: last held 2026 (26-31 Jul), 2028 not yet listed
+series	grc-quantum-sensing	ok	1	0	[seriesA] row grc-quantum-sensing-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	grc-superconductivity	ok	1	0	[seriesA] row grc-superconductivity-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	hdqs	ok	1	0	[seriesA] Benasque 2027 list has no HDQS workshop; next edition still TBA (2028 earliest)
+series	icap	ok	1	0	[seriesA] row icap-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	icisct	skipped	0	0	[seriesA] not_tracked series (out of scope/one-off); nothing to check
+series	icols	ok	1	0	[seriesA] icols2027.com: 12-16 Jul 2027 K'gari; abstract submission TBA
+series	icop	ok	1	0	[seriesA] icop2026.it only shows 2026 (L'Aquila); ICOP 2028 not announced
+series	icqe	ok	1	0	[seriesA] row icqe current (dated/future), verified 2026-12-09; not re-fetched this run
+series	icqt	ok	1	0	[seriesA] conference.rqc.ru: 'See you at ICQT-2027', date placeholder XX-XX 2027; still TBA
+series	icton	ok	1	0	[seriesA] row icton-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	ictp-winter-college-optics	ok	1	0	[seriesA] row ictp-winter-college-optics-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	ieee-photonics-benelux	ok	1	0	[seriesA] photonics-benelux.org / aanmelder: 2026 symposium (VU Amsterdam 23-24 Nov) done; 2027 host not announced
+series	ieee-qce	ok	1	0	[seriesA] qce.quantum.ieee.org confirms QCE27 10-15 Oct 2027 Raleigh; CFP not yet posted
+series	ieee-qcnc	ok	1	0	[seriesA] row ieee-qcnc-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	ieee-qpain	ok	1	0	[seriesA] row ieee-qpain-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	ieee-rapid	ok	1	0	[seriesA] ieee-rapid.org still shows RAPID 2026; rapid-2027 row (verified 2026-12-02) kept, no new info
+series	ieee-siphotonics	ok	1	0	[seriesA] row ieee-siphotonics-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	ieee-sum	ok	1	0	[seriesA] ieee-sum.org shows SUM 2027 12-14 Jul 2027; deadlines not posted
+series	ihp-qcrypto	ok	1	0	[seriesA] row ihp-qcrypto-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	iisw	ok	1	0	[seriesA] row iisw-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	ingen	ok	1	0	[seriesA] Only ingen2026.epfl.ch found (21-25 Jun 2026); no ingen2027 site yet
+series	inow	ok	1	0	[seriesA] iNOW 2026 Beijing/Tianjin (Aug 2026) done; 2027 host not announced
+series	inp-webinar	skipped	0	0	[seriesA] not_tracked series (out of scope/one-off); nothing to check
+series	inphomir-school	skipped	0	0	[seriesA] not_tracked series (out of scope/one-off); nothing to check
+series	iop-superconductivity-summer-school	ok	1	0	[seriesA] iop.eventsair.com/9scss still 9th school (2026); 10th (2028) not announced
+series	ipc	ok	1	0	[seriesA] ieee-ipc.org still shows IPC 2026; ipc-2027 (Eindhoven, 7-11 Nov) row current, verified 2026-12-09
+series	ipr	ok	1	0	[seriesA] row ipr-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	iqis	ok	1	0	[seriesA] IQIS 2026 Trento (7-11 Sep) done; IQIS 2027 venue not announced
+series	iqn-summer-school	ok	1	0	[seriesA] iqnhub.org confirms QuNeSS 27 Jun-3 Jul 2027 Edinburgh; row current
+series	iqt-nordics	ok	1	0	[seriesA] row iqt-nordics-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	isec	ok	1	0	[seriesA] row isec-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	islc	ok	1	0	[seriesA] row islc-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	iss	ok	1	0	[seriesA] iss-board.org: ISS2026 Toyama 1-3 Dec 2026 done; ISS2027 (40th) not yet announced officially
+series	issw	ok	1	0	[seriesA] row issw-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	it-fab-school	ok	1	0	[seriesA] handsonschool.it-fab.it still shows 2026 Turin edition (27-30 Oct); 2027 TBA
+series	itamp-winter-school	ok	1	0	[seriesA] row itamp-winter-school-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	itg-photonic-networks	ok	1	0	[seriesA] PN 2027 announced on vde.com/pn: 11-12 May 2027, Fraunhofer HHI Berlin, submission deadline 31 Jan 2027 -> itg-pn-2027 dated, cfp_open
+series	iwssd	ok	1	0	[seriesA] KEK news 8 Dec 2026: IWSSD 2026 held 27-29 Nov 2026; no next edition announced
+series	jeppix-pic-training	ok	1	0	[seriesA] JePPIX page: 2027 PIC Design Course fall 2027 Eindhoven, dates still TBA
+series	kryo	ok	1	0	[seriesA] KRYO 2026 Suhl held 20-22 Sep 2026; 2027 host not announced
+series	lake-como	ok	1	0	[seriesA] Lake Como School 2027 calendar (schools #294-329) has no ultrafast quantum optics school -> no 2027 edition; consider renaming placeholder to 2028
+series	laser-wop	ok	1	0	[seriesA] row laser-wop-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	les-houches-eqs	ok	1	0	[seriesA] row les-houches-eqs-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	les-houches-ftqc	ok	1	0	[seriesA] row les-houches-ftqc-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	les-houches-lowdim-fluids	ok	1	0	[seriesA] Les Houches program 2027 confirms 14-19 Mar 2027; row current
+series	les-houches-niqo	ok	1	0	[seriesA] row les-houches-niqo-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	les-houches-pa	ok	1	0	[seriesA] row les-houches-pa-next current (dated/future), verified 2026-12-09; not re-fetched this run
+series	les-houches-photonics-ai	ok	1	0	[seriesA] row les-houches-photonics-ai-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	les-houches-qnest	ok	1	0	[seriesA] row les-houches-qnest-2027 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	lphys	ok	1	0	[seriesA] lasphys.com confirms LPHYS'27 5-9 Jul 2027 Montecatini Terme; row current
+series	lt	ok	1	0	[seriesA] row lt31-2028 current (dated/future), verified 2026-12-09; not re-fetched this run
+series	ltd	ok	1	0	"[seriesB] LTD-22 dated via INSPIRE conference record: 27 Jun-2 Jul 2027, Magazzini del Cotone, Genova; official site URL not found (INSPIRE ""website"" link not resolvable here, guessed ltd22 hosts blocked) -> row updated to upcoming"
+series	manep-winter-school	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	matsus-spring	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	mauterndorf	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	meta	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	metamaterials-congress	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	ml4q-summer-school	ok	0	0	[seriesB] ml4q.de: 2026 school was Aachen 28 Sep-2 Oct; no 2027 summer school announced (only Platforms course Mar 2027) - keep TBA
+series	mne	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	moc	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	mwp	ok	0	0	"[seriesB] mwp2027.org still ""under construction""; 2026 edition was Matsue 24-27 Aug 2026; no 2027 dates"
+series	nanolight	ok	0	0	[seriesB] benasque.org 2028 programme lists Benasque Quantum Optics 2028 but no Nanolight 2028 yet - keep TBA
+series	nanometa	ok	0	0	[seriesB] nanometa.org still shows 2026 edition; 2028 dates not published - keep TBA
+series	nanop	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	nanoplasmeta	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	nanoqi	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	nanowire-week	ok	0	0	[seriesB] nanowireweek.org still shows 2025 Cambridge; no 2027 edition announced - keep TBA
+series	nbqss	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	nitrides-new-light	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	nlphotonics-winter-school	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	noeks-18	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	noma	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	npl-single-photon-workshop	ok	0	0	[seriesB] NPL page still shows Feb 2026 edition; no next edition - keep TBA
+series	nqcc-scalability	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	nrw-nano	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	nusod	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	nwo-physics	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	obergurgl-qo	ok	0	0	[seriesB] obergurgl2028 page not found yet - keep TBA candidate
+series	oecc	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	oecs	ok	0	0	[seriesB] no OECS20 (2027) announcement or site found (oecs19.pl silent on next host) - keep TBA candidate
+series	ofc	ok	1	0	[seriesB] ofcconference.org re-checked: 7-11 Mar 2027 LA - row current
+series	omn	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	onna	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	opd	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	opic	ok	1	0	[seriesB] opicon.jp: submission deadline extended 11 Dec -> 28 Dec 2026; still cfp_open
+series	opon	ok	0	0	[seriesB] no 9th OPON announcement found - keep TBA
+series	optecnet-jahrestagung	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	optica-design-fab	ok	1	0	[seriesB] optica.org/Events: extended paper deadline 15 Dec 2026 passed -> cfp_closed
+series	optica-laser-congress	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	optica-nlo	ok	0	0	[seriesB] optica.org NLO page still shows 2025 edition; Optica 2027 events portfolio PDF does not list NLO 2027; no announcement - keep TBA
+series	optica-quantum	ok	1	0	[seriesB] optica.org re-checked: 6-10 Jun 2027 Bella Center Copenhagen, deadline 9 Feb 2027 - row current
+series	optima	skipped	0	0	[seriesB] not_tracked series (low relevance), next_expected n/a
+series	owtnm	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	paris-saclay-plasmonics-school	ok	0	0	[seriesB] no ps2-2027 sciencesconf site found - keep TBA candidate
+series	pgc	skipped	0	0	[seriesB] not_tracked series (low relevance), next_expected n/a
+series	photon-iop	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	photonica	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	photonics-days	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	photonics-ireland	ok	0	0	[seriesB] photonicsireland.ie has no 2027 announcement yet (2027 host was announced at close of PI 2025 Cork but not online); set website/official_url to photonicsireland.ie
+series	photonics-north	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	photonics-switching	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	photonics-west	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	pic-international	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	pic-summit-europe	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	piers	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	plasmonica	ok	1	0	"[seriesB] plasmonica.it confirms Rende 2027, venue Bv President Hotel Rende, ""more info soon""; dates conflict (EOS co-sponsor page 7-9 Jul 2027 vs Plasmonica Bluesky Jul 2026 post 8-10 Sep 2027) -> dates kept TBA, venue updated"
+series	plmcn	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	pqe	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	q-expo	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	q2b-chicago	ok	0	1	[seriesB] q2b-chicago-2026 (8-10 Dec) passed -> archived; Q2B site/past-events list only Tokyo 2027 (1-2 Jun); Chicago 2027 not announced -> added TBA placeholder q2b-chicago-2027 (candidate)
+series	q2b-copenhagen	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	qcmc	ok	1	0	[seriesB] qcmc2027.com re-checked (site launched 9 Nov): 9-13 Aug 2027 Ottawa, deadlines TBA - row current
+series	qcrypt	ok	1	0	[seriesB] qcrypt.net re-checked: Vienna 23-27 Aug 2027, no CFP yet - row current
+series	qd	ok	0	0	"[seriesB] no QD2028 announcement found (only WASET look-alike ""ICQD"" results, predatory) - keep TBA"
+series	qip	ok	1	0	[seriesB] qipconference.org/2027: early-bird registration closes 31 Dec 2026 (row had 20 Dec) -> corrected; status cfp_closed unchanged
+series	qkd-summer-school	ok	0	0	[seriesB] IQC page: Waterloo hosts in odd years; 2027 edition not yet posted - keep TBA
+series	qno	ok	0	1	[seriesB] qno-2026 (7-10 Dec) passed -> archived; irregular series (2018, 2019, 2026), no next edition announced -> added candidate placeholder qno-next
+series	qon	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	qpih-workshop	ok	0	0	[seriesB] Fraunhofer IOF events page lists no 2027 QPIH workshop yet - keep TBA
+series	qps	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	qschool-single-photonics	ok	0	0	[seriesB] not re-searched this run; row TBA, verified 2026-12-09
+series	qsl	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quamp	ok	0	0	[seriesB] no QuAMP 2027 page on IOP yet - keep TBA
+series	quantum-days	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quantum-dot-day	ok	0	0	[seriesB] QDD 2026 Sheffield 26 Nov held; no 2027 host announced - keep TBA
+series	quantum-effects	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quantum-ideas-factory	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quantum-innovation	ok	0	1	[seriesB] QI2026 Nagoya concluded (qi2026.jp news 14 Dec) -> archived; QI2027 not yet announced -> added TBA placeholder quantum-innovation-2027
+series	quantum-korea	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quantum-meets	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quantum-networks-summit	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quantum-optics-latam	ok	0	1	[seriesB] Quantum Optics XI Merida (7-11 Dec) passed -> archived; biennial -> added TBA placeholder quantum-optics-latam-2028 (QO XII)
+series	quantum-photonics-erfurt	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quantum-tech-world	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quantumatter	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	quest-cryo-sc-computing	ok	0	0	[seriesB] questconf.com still shows QUEST 2026 Niigata; 2027 not announced - keep TBA
+series	quest-is	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	qunew	ok	1	0	[seriesB] OIST page: oral submission deadline 31 Dec 2026, poster 15 Mar 2027, early bird 14 Apr, registration closes 12 May 2027 -> row deadlines updated, still cfp_open
+series	qvls-winter-school	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	reiqi	ok	0	0	[seriesB] reiqi.sciencesconf.org still shows Delft 2026; 2027 host not announced - keep TBA
+series	rptu-cavity-week	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	sbdd	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	scom	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	sfqo	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	sheffield-qon-winter-school	ok	1	0	[seriesB] official site: poster abstract deadline 15 Dec 2026 passed -> cfp_closed; registration open until 15 Jan 2027
+series	siegman-school	ok	0	0	[seriesB] Optica site shows 2026 Milano edition only; 2027 host not announced (RFP covers 2026-2028) - keep TBA
+series	sioe	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	siqew	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	sm2q	ok	0	0	[seriesB] SM2Q-2026 (2-4 Dec) held; no SM2Q-2027 announcement yet - keep TBA
+series	spie-clp-apc	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	spie-ds	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	spie-oo	ok	1	0	[seriesB] spie.org: post-deadline submissions accepted until 9 Dec 2026, now passed -> cfp_closed
+series	spie-op	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	spie-pe	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	spie-pfq	ok	0	0	[seriesB] SPIE calendar (Dec 2026) does not yet list Photonics for Quantum 2027; still TBA dates (Waterloo)
+series	spp	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	spw	ok	1	0	[seriesB] spw2027.org re-checked: 15-19 Nov 2027 Singapore, abstract deadline 1 Jul 2027, early reg 15 Sep 2027 - row current
+series	sqa	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	swiss-quantum-days	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	tfln	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	tqc	ok	1	0	[seriesB] tqc-conference.org (2027 site created 18 Nov): 28 Aug-3 Sep 2027 incl. weekend tutorials, Maison MINATEC Grenoble; start date corrected from 30 Aug; deadlines TBA
+series	uk-nqt-showcase	ok	0	0	[seriesB] 2026 Showcase held 6 Nov 2026 (Business Design Centre); 2027 date not announced - keep TBA
+series	uk-semiconductors	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	us-sce-workshop	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	vcq-summer-school	ok	0	0	[seriesB] vcq-quantum.at summer school page lists no 2027 edition - keep TBA
+series	weh-dm-quantum-devices	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	weh-entanglement	ok	1	0	[seriesB] WEH page reached (14-17 Feb 2027 Bad Honnef); application deadline 9 Dec 2026 passed -> cfp_closed
+series	weh-molecules-qt	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	weh-photonic-qi	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	weh-qt-atomic-armenia	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	weh-quantum-magnonics	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	weh-schroedinger-cats	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	weh-snspd	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	wolte	ok	0	0	[seriesB] IEEE CSC calendar has no WOLTE 2028 yet - keep TBA
+series	world-of-quantum	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	wsof	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	yao	ok	1	0	[seriesB] row current, verified 2026-12-09
+series	yqis	ok	0	0	[seriesB] yqisconference.org still seeking 2027 organiser - keep TBA
+hub	cern-drd5-quantum-sensors	ok	0	0	[merge] new hub discovered and swept this run
+hub	ticino-osservatorio-csf	ok	0	0	[merge] new hub discovered and swept this run
+series	jaszowiec	ok	1	0	[merge] new series discovered this run; next edition row added
+series	cec-icmc	ok	1	0	[merge] new series discovered this run; next edition row added
+series	mcqst-conference	ok	1	0	[merge] new series discovered this run; next edition row added
+series	sigcomm-qunet	ok	1	0	[merge] new series discovered this run; next edition row added
+series	jena-light	ok	1	0	[merge] new series discovered this run; next edition row added
+series	qphoton-networking	ok	1	0	[merge] new series discovered this run; next edition row added
+series	bicop	ok	1	0	[merge] new series discovered this run; next edition row added
+series	isopc	ok	1	0	[merge] new series discovered this run; next edition row added
+series	riao-rno	ok	1	0	[merge] new series discovered this run; next edition row added
+series	iztech-quantum-days	ok	1	0	[merge] new series discovered this run; next edition row added
+series	pd-workshop	ok	1	0	[merge] new series discovered this run; next edition row added
