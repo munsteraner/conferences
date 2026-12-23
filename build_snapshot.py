@@ -293,6 +293,14 @@ def main():
     from collections import Counter
     for s, n in sorted(Counter(r["status"] for r in rows).items()):
         print(f"  {s:12s} {n}")
+    # deadlines that passed since the last run: look for an extension by hand
+    for r in rows:
+        if r["status"] == "cfp_open":
+            for c in ("abstract_deadline", "paper_deadline"):
+                d = parse_date(r[c])
+                if d and d < today:
+                    print(f"WARN: {r['id']} is cfp_open but {c} {d} has passed "
+                          "- check for extension or set cfp_closed")
     if errs:
         print("SELF-CHECK FAILED:")
         for e in errs:
