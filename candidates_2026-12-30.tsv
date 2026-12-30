@@ -1,0 +1,95 @@
+name	url	reason	found_by
+EPIC Online Technology Meeting on Optical Interposers	https://epic-photonics.com/events/epic-online-technology-meeting-on-optical-interposers/	online industry/packaging meeting (rejected on 2026-12-16 as well)	hubs_1
+EPIC Online Technology Meeting on Co-Packaged Optics	https://epic-photonics.com/events/epic-online-technology-meeting-on-co-packaged-optics/	online industry/packaging meeting (rejected on 2026-12-16 as well)	hubs_1
+2027 Optica Quantum Executive Forum	https://www.optica.org/events/industry_events/2027/quantum_executive_forum/	invitation-style industry event at Quantum 2.0; not a scientific meeting	hubs_1
+QLife: Quantum Sensing in the Life Sciences (880. WE-Heraeus-Seminar)	https://www.we-heraeus-stiftung.de/veranstaltungen/qlife-quantum-sensing-in-the-life-sciences/	life-science sensing (rejected on 2026-12-23 as well)	hubs_1
+Simulation of far-from-equilibrium quantum many-body dynamics (SimQuDyn 2027)	https://indico.physik.uni-muenchen.de/event/755/	quantum many-body simulation theory, no photonics (rejected again, as on 2026-12-23)	hubs_1
+AFQC 2027 - Austauschforum Quantencomputing (DLR QCI / Quantum Valley Lower Saxony)	https://qci.dlr.de/en/live/afqc2027/	quantum-computing industry festival (rejected on 2026-12-23 as well)	hubs_1
+Quantum Australia Conference 2027	https://www.quantum-australia-conference.com/	industry/policy conference outside Europe	hubs_1
+Quantum Hardware, Software, and Sensing Conference 2027 (QWT27)	https://www.quantumway.org/	looks like a commercial pay-to-speak conference (rejected again, as on 2026-12-23)	hubs_1
+Passive Silicon Photonics Fabrication Workshop 2027 (CMC/FABrIC, SiEPIC)	https://fabricinnovation.ca/passive-silicon-photonics-fabrication-workshop-2027/	registration closed 16 Dec 2026, Canadian credit course (rejected on 2026-12-23)	queries
+SEMICON West 2027 (session: Next-Gen Photonics)	https://www.semiconwest.org/	semiconductor trade show, one photonics session, outside Europe	queries
+Photonics Packaging Course (Tyndall / EUROPRACTICE / PIXEurope), February 2027	https://www.tyndall.ie/event/photonics-packaging-course-in-person-training-2/	registration closed 14 Dec 2026; the April run of the same course is tracked	queries
+CORNERSTONE PIC Bootcamp CORE: Design Workshop at Photonics West 2027 (WS9021)	https://spie.org/PW/course/pic-bootcamp-design-workshop-commercially-sponsored	one-day commercially sponsored course at Photonics West	queries
+Quantum Spintronics 2027 (NTNU QuSpin international conference)	https://www.ntnu.edu/quspin/workshops	spintronics (rejected on 2026-12-16 as well)	queries
+Quantum Australia Conference 2027	https://www.quantum-australia-conference.com/	industry/policy conference outside Europe	queries
+2027 Optica Quantum Executive Forum	https://www.optica.org/events/industry_events/2027/quantum_executive_forum/	duplicate find of the Optica Quantum Executive Forum	queries
+Optica Online Industry Meeting: Advanced Packaging for Photonics	https://www.optica.org/events/webinar/2027/october/advanced_packaging_for_photonics/	online industry webinar	queries
+Optica ImageSense Congress 2027	https://www.optica.org/imagesense	out of scope (imaging/sensing)	queries
+Joint ICTP-SAIFR/MITP School on Quantum Sensors for Fundamental Physics	https://www.ictp-saifr.org/saifr-mitp-qsfp2027/	duplicate (ictp-saifr-quantum-sensors-2027); site gives application deadline 15 Jun 2027	reverify_1
+Photonics Packaging Course, 9-11 Feb 2027, Cork	https://www.europractice.stfc.ac.uk/training/course_details.cfml?CourseInstanceID=619	registration closed 14 Dec 2026; April run added instead	reverify_2
+QC4HEP Working Group meeting, 9-10 Feb 2027, Valencia	https://indico.ific.uv.es/event/8768/	out of scope (quantum computing applications for high-energy physics)	reverify_2
+InLitho 2027 - India Lithography Workshop, 22 Jan 2027	https://www.genisys-gmbh.com/	one-day local lithography vendor/user event; event page not readable	reverify_2
+NanoIC A14 PDK workshop, 18-20 Jan 2027, Leuven	https://www.europractice.stfc.ac.uk/training/course_details.cfml?CourseInstanceID=615	out of scope (CMOS digital design)	reverify_2
+PASREG 2027, Liege	https://www.esas.org/events/	out of scope (bulk REBCO superconductors)	reverify_2
+MT30, 3-8 Oct 2027, Busan	https://www.esas.org/events/	out of scope (magnet technology)	reverify_2
+IREF27, 15-19 Feb 2027, Torino	https://www.esas.org/events/	out of scope (HTS irradiation for fusion)	reverify_2
+Photonics, MedTech and the Future of Healthcare (Eindhoven, 17 Feb 2027)	https://photondelta.com/events	out of scope (biomedical photonics industry event)	reverify_3
+QVLS Quantum Day, 4 May 2027, Braunschweig	https://qvls.de/event/qvls-quantum-day/	unverified lead: seen only in a search summary, page not readable; regional networking event, not a row	series_1
+SimQuDyn Conference, Munich, 22-25 Mar 2027	https://www.mcqst.de/news-and-events/events/simqudyn-2026.html	out of scope (many-body dynamics simulation; borderline)	series_2
+Cold-Atoms School: Quantum Simulation with Ultracold Atoms, Les Houches, 18-29 Oct 2027	https://www.houches-school-physics.com/program/program-2027/	out of scope (cold-atom many-body simulation; borderline T7)	series_2
+Quantum Act: What Next? (online, 14 Jan 2027)	https://qt.eu/events/	out of scope: policy	hubs_1
+AIDAQ AI, Data and Quantum Summit (Berlin, 21-22 Sep 2027)	https://qt.eu/events/	out of scope: AI/data business event	hubs_1
+BAQ2027 Biological, Artificial and Quantum Intelligence (Okinawa, 2-4 Mar 2027)	https://www.oist.jp/conference/baq2027	out of scope: neural networks / quantum machine learning	hubs_1
+FQM2027 Quantum Materials (Okinawa, 18-22 Jan 2027)	https://www.oist.jp/conference/fqm2027	out of scope: quantum materials; registration closed	hubs_1
+Winter School on Ultracold Quantum Many-Body Systems (Benasque, 24-30 Jan 2027)	https://www.benasque.org/new_general/cgi-bin/years.pl?ano=2027	out of scope: cold atoms	hubs_1
+AMO systems as sensors of gravitational physics (Benasque, 9-15 May 2027)	https://www.benasque.org/new_general/cgi-bin/years.pl?ano=2027	out of scope: gravity sensing	hubs_1
+Atomtronics 2028; QIHEP 2028 (Benasque)	https://benasque.org/new_general/cgi-bin/years.pl?ano=2028	out of scope: cold atoms / high-energy physics	hubs_1
+Cold-Atoms School: Quantum Simulation (Les Houches, 18-29 Oct 2027)	https://www.houches-school-physics.com/program/program-2027/	out of scope: cold atoms	hubs_1
+School on Low-Dimensional Quantum Matter (Les Houches, 4-15 Oct 2027)	https://www.houches-school-physics.com/program/program-2027/	out of scope: condensed matter; no description yet	hubs_1
+Generative Modeling in Quantum Science (875. WEH, 17-21 Jan 2027)	https://indico.we-heraeus-stiftung.de/event/59/registrations/171/	out of scope: machine learning; applications closed	hubs_1
+Exploring the Universality of Hyperuniformity (885. WEH, 23-27 May 2027)	https://indico.we-heraeus-stiftung.de/event/64/	borderline: photonic materials only a side topic	hubs_1
+Qubits and Cones (WEH-Lorentz, 12-16 Jul 2027)	https://www.we-heraeus-stiftung.de/veranstaltungen/seite-4/	out of scope: optimisation theory	hubs_1
+Electronic Properties of Low-dimensional Quantum and Nanomaterials (WEH Belgrade, 6-10 Sep 2027)	https://www.we-heraeus-stiftung.de/veranstaltungen/seite-5/	out of scope: electronic properties	hubs_1
+Latest Insights into the Quantum World with SPM (WEH, 5-9 Dec 2027)	https://www.we-heraeus-stiftung.de/veranstaltungen/seite-7/	out of scope: scanning probe microscopy	hubs_1
+PIXEurope webinars (20 and 21 Jan 2027)	https://pixeurope.eu/training/	covered: previews of the two PIXEurope course rows	hubs_1
+Optica Global Advanced Manufacturing Alliance 2027 (Veldhoven, 12-13 May 2027)	https://www.optica.org/industry/industry_events	out of scope: optics manufacturing industry	hubs_1
+Photonics, MedTech and the Future of Healthcare (Eindhoven, 17 Feb 2027)	https://photondelta.com/events	out of scope: medical photonics	hubs_1
+ITF World 2027 (Antwerp, 25-26 May 2027)	https://novumagenda.eu/sectors/semiconductors-photonics/	out of scope: general semiconductor industry	hubs_1
+EPFL Quantum Hackathon (Lausanne, 12-14 Mar 2027)	https://quantum.scnat.ch/en/news_and_events	out of scope: student hackathon	hubs_1
+Photonics Day Jena 2027 (28 Sep 2027)	https://www.iof.fraunhofer.de/en/events/training-and-courses.html	out of scope: student career event	hubs_1
+NT27 (Nanjing, 11-16 Jun 2027)	https://flatland-pi.vercel.app/conferences.html	out of scope: nanotubes; date from third-party list	hubs_1
+Symposium on VLSI Technology and Circuits 2027 (Kyoto, 20-24 Jun 2027)	https://flatland-pi.vercel.app/conferences.html	out of scope: CMOS electronics; date from third-party list	hubs_1
+InLitho 2027 India Lithography Workshop (22 Jan 2027)	https://www.genisys-gmbh.com/	out of scope: regional lithography workshop	hubs_1
+2nd European Conference on PQC Migration (The Hague, 9-10 Mar 2027)	https://www.squad-germany.de/en/2nd-european-conference-on-pqc-migration/	out of scope: post-quantum cryptography, no photonics; date from search summary	hubs_1
+QWT27 Quantum Hardware, Software, and Sensing Conference (Tromso, 22-24 Feb 2027)	https://www.quantumway.org/	rejected again: 'Quantum Way' is on the quantum.info junk-conference list, although the QR.N events page lists it	hubs_2
+GMEPQT-2027 Photonics and Quantum Technologies (Barcelona, 21-23 Jun 2027)	https://gmepqt2027.com/	doubtful: no named organiser, speakers or committee; placeholder statistics	hubs_2
+IEEE INEC 2027 (Penang, 12-15 Jul 2027, abstracts 15 Jan)	https://www.ieeeinec.org/	nanoelectronics; nanophotonics only a side track, Asia	hubs_2
+INTERPHOTONICS 2027 (Kemer, 25 Apr-1 May 2027)	https://www.interphotonics.org/	unfocused general photonics; abstracts closed 4 Dec 2026	hubs_2
+Arizona Photonics Days 2027 (Tucson, 27-29 Jan)	https://www.aztechcouncil.org/event/apd-2027/	regional US industry cluster event, classical	hubs_2
+SBFoton IOPC 2027 (Sao Paulo, 11-14 Apr 2027)	https://conference2027.sbfoton.org.br/	rejected in an earlier run; now only posters open until 15 Jan 2027; has an optical quantum technologies topic, so could be reconsidered	hubs_2
+XI Winter Workshop on Nitride Semiconductors (Zakopane, 14-19 Mar 2027)	https://semiconductorcalendar.com/topics/photonics/page/6/	invitation only per aggregator; official page not checked	hubs_2
+C-PIC Future Leaders 2027 Mini-Sandpit (East Horsley, 12-14 Jan)	https://semiconductorcalendar.com/topics/photonics/	selected participants only (UK)	hubs_2
+KOALA 2027 student conference on optics, atoms and laser applications (Perth, 2027)	https://www.linkedin.com/posts/australian-and-new-zealand-optical-society_congrats-daniel-anzos-are-always-proud-activity-7538350696950087680-S3HK	regional student conference, dates not announced	hubs_2
+Australian Physical Computation Workshop (Canberra, 3 Feb 2027)	https://www.physics.org.au/event-6937284	one-day regional workshop, photonics one of many platforms	hubs_2
+MATSUS Fall 2027 (Madrid, 25-29 Oct 2027)	https://www.nanoge.org/MATSUSFall27	still perovskite/energy/catalysis only	hubs_2
+NIST QMMS workshop (Gaithersburg, 24-25 Feb 2027); HKUST chirality program (6-8 Jan); Qmet Tech quantum sensing workshop (Kolkata, 4-6 Jan)	https://semiconductorcalendar.com/topics/quantum-hardware/	aggregator only; materials focus, distant or days away	hubs_2
+AIM Photonics PIC-1 online course (12 Feb-27 Apr 2027)	https://www.aimphotonics.com/course-calendar	ten-week online course, not a meeting	hubs_2
+CORNERSTONE PIC Bootcamps (31 Jan, 23-24 Feb, 23/24/25 Mar 2027)	https://cornerstone.sotonfab.co.uk/current-training-courses/	short paid trainings, rejected in earlier runs	hubs_2
+Telluride 2027: molecular spin qubits, polariton chemistry, molecules for QIP, atom-precise clusters	https://registration.telluridescience.org/	chemistry focus, rejected in earlier runs	hubs_2
+Quantum Spintronics 2027 (Trondheim), Quantum Simulations (Israel), Quantum Australia, SEEQA, USEQIP and similar	https://quantum.info/conf/	rejected in earlier runs; no reason to change	hubs_2
+ECFA WISPP school (CERN, 1-12 Feb 2027)	https://indico.cern.ch/event/1683986/	particle-physics instrumentation, application closed	hubs_2
+QuanTiP: Strongly Correlated Quantum Matter (Paris, 5-7 Jul); Relativistic Quantum Information (18-21 May)	https://quantip.org/en/homepage/	theory / correlated materials	hubs_2
+Munich Quantum Defence Forum (10-11 Feb 2027)	https://qbn.world/home/qbn-events/	out of scope: invitation-only defence/industry forum	hubs_3
+Quantum Renaissance (Florence, 1-2 Apr 2027)	https://thequantumrenaissance.com/	out of scope: policy/business event	hubs_3
+GRETSI summer school Peyresq: Information et Calcul Quantiques (20-26 Jun 2027)	https://gretsi.fr/peyresq2027	out of scope: quantum information theory/algorithms for signal processing, French-language programme	hubs_3
+WIO 2027 Workshop on Information Optics (Marseille, 30 May-3 Jun 2027)	https://wio2027.sciencesconf.org	out of scope: imaging/holography, quantum optics only a side topic; submissions to 28 Feb 2027	hubs_3
+EWOFS 2027 European Workshop on Optical Fibre Sensors (Aveiro, 7-10 Sep 2027)	https://world-wide.org/photonics/calendar	out of scope: fibre sensing	hubs_3
+EUROPRACTICE/PIXEurope Photonics Packaging Course (Cork, 13-15 Apr 2027; registration closes 26 Jan)	https://www.europractice.stfc.ac.uk/training/course_details.cfml?CourseInstanceID=617	technician-type training, rejected in earlier runs; could interest group members building packaged PICs	hubs_3
+QCSH 2027 Quantum Nanodevices: Charge, Spin and Heat (Tokyo, 3-4 Mar 2027)	https://world-wide.org/workshops/international-workshop-quantum-nanodevices-bljoixfy	out of scope: quantum transport	hubs_3
+Quantum Spintronics 2027 (Trondheim, 8-10 Jun 2027)	https://www.ntnu.edu/quspin/workshops	out of scope: spintronics	hubs_3
+Fourth Quantum Communication Conclave (New Delhi, 12 Jan 2027)	https://www.tec.gov.in/public/qcc-introduction	out of scope: post-quantum-cryptography policy; organiser page shows 8 Oct 2026 instead of 12 Jan 2027	hubs_3
+Varenna Course 221 Cold and Ultracold Molecules (9-14 Jul 2027)	https://en.sif.it/courses/fermi_school/2027	out of scope: cold molecules	hubs_3
+ICQPCIQS Sapporo Mar 2027	https://www.allconferencealert.com/conference/quantum-photonic-chips-and-integrated-quantum-systems-sapporo-japan-mar-2027-3274062	out of scope: aggregator-only listing, no venue or official site, likely predatory	queries
+ICQPICT Singapore May 2027	https://www.allconferencealert.com/conference/quantum-photonics-and-integrated-circuit-technologies-singapore-singapore-may-2027-3270141	as above	queries
+ICQEIPS Doha May 2027	https://www.allconferencealert.com/conference/quantum-engineering-and-integrated-photonic-systems-doha-qatar-may-2027-3270301	as above	queries
+GMEPQT-2027 Barcelona	https://gmepqt2027.com/	likely predatory: no committee or speakers, template text	queries
+OPTIXS 2028	https://optixs.org/	likely predatory: page contradicts itself on location (Lisbon/Singapore)	queries
+PIC / micro-transfer printing intro webinars (20, 21 Jan 2027)	https://pixeurope.eu/training/	1-hour intro webinars for the courses listed as rows	queries
+Optica Online: Co-Packaged & Pluggable Optics (12 Jan, 21 Sep 2027)	https://www.optica.org/events/webinar/2027/january/co-packaged_pluggable_optics/	out of scope: datacom webinars	queries
+MicroLED / Optical I/O Connect 2027 Eindhoven	https://www.microledconnect.com/agenda-2027	out of scope: display/datacom trade event	queries
+ChipLight summer school, Riga	https://www.rtu.lv/en/studies/short-term-studies/summer-schools/chiplight-building-the-future-of-integrated-photonics	past (3-14 Aug 2026); no 2027 edition announced, recheck in spring	queries
+EFDS/HHI workshop Photonic Integrated Circuits	https://efds.org/event/pics/	past (2-3 Jun 2026); no 2027 edition found	queries
+Malaga microcredential Integrated Quantum Photonics	https://www.photonics-rf.uma.es/microcredential/m10/	past (20-31 Jul 2026); no 2027 dates	queries
+EPFL MICRO-635 Single-photon detectors	https://edu.epfl.ch/coursebook/en/single-photon-detectors-MICRO-635	regular doctoral course, last given 31 Aug-4 Sep 2026	queries
+UNESCO-Groningen remote workshop on quantum sensing (Apr-May 2027)	https://rid.ug.edu.gh/node/643	out of scope: introductory diamond sensing course	queries
